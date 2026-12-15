@@ -151,5 +151,5 @@ Next jobs
 2. Answer the "takes X in, produces Y" question for blueprint v2.0.
 3. Start the Obsidian setup with the Google Docs notes.
 4. OCTOBER 26, 2026 — UPDATED APPLICATION OBJECTIVE
-5. The earlier Google Docs → Obsidian organization aim remains relevant. The approved first practical mission is now a staged local-LLM Google Docs library indexer: inventory, summarize/classify, store local records, search, then propose organization for user approval. This does not change the historical Phase 1 results or the accepted v0.4 checkpoint. See https://docs.google.com/document/d/1ZCyfA5ZPnjdra278vxhKV6skRjvhtkeA11C6yKwKbyY/edit
+5. The earlier Google Docs → Obsidian organization aim remains relevant. The approved first practical mission is now a staged local-LLM Google Docs library indexer: inventory, summarize/classify, store local records, search, then propose organization for user approval. This does not change the historical Phase 1 results or the accepted v0.4 checkpoint. See [REDACTED-DRIVE-LOCATOR]
 6.

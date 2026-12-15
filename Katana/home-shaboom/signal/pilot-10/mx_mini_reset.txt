@@ -41,7 +41,7 @@ Open a terminal and run:
 Wait for the MX Keys Mini to appear and note its address. Then:
 
 
-    pair D7:F8:A1:30:5E:86
+    pair [REDACTED-DEVICE-ADDRESS]
 
 
 A six-digit passkey will be shown in the terminal. Type that passkey ON THE MX KEYBOARD ITSELF and press Enter, within about 30 seconds.
@@ -50,19 +50,19 @@ A six-digit passkey will be shown in the terminal. Type that passkey ON THE MX K
 If you get an "AlreadyExists" error, run this first and then pair again:
 
 
-    remove D7:F8:A1:30:5E:86
+    remove [REDACTED-DEVICE-ADDRESS]
 
 
 Once paired, make it reconnect automatically:
 
 
-    trust D7:F8:A1:30:5E:86
+    trust [REDACTED-DEVICE-ADDRESS]
     exit
 
 
 KNOWN DEVICE ADDRESSES
-MX Keys Mini keyboard — D7:F8:A1:30:5E:86
-M720 Triathlon mouse — F6:3F:32:77:44:2A
+MX Keys Mini keyboard — [REDACTED-DEVICE-ADDRESS]
+M720 Triathlon mouse — [REDACTED-DEVICE-ADDRESS]
 
 
 RE-PAIRING THE OTHER DEVICES

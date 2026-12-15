@@ -1,7 +1,7 @@
 THE SIGNAL | CONTEXT ISOLATION & EVIDENCE INTEGRITY
 Parallel architecture draft v0.1 • Exploratory, not authoritative • October 26, 2026
 Companion discussion: The Signal | Architecture, Core Values & Specialist Models — Complete Discussion
-https://docs.google.com/document/d/1NACSygqb2_3CvG8E88jNjsk6xKcsPZ8Ok83Fw8MIiYI/edit
+[REDACTED-DRIVE-LOCATOR]
 Purpose
 Explore how The Signal could protect precise technical reasoning against unsupported, irrelevant, untraceable or conflicting information while respecting Tiny Board's hardware limits. This is a discovery document, not an approved implementation plan. Its purpose is to make the idea understandable and testable without designing the entire future system prematurely.
 Current intentions (grounded in discussion)
@@ -123,4 +123,4 @@ PROMOTION RULE: Only move a proposed mechanism into the Authoritative specificat
 
 
 APPLICATION LINKAGE — OCTOBER 26, 2026
-The first realistic proving ground for context isolation is the planned local Google Docs Library Indexer. Summarize one document/chunk at a time using only authorized payloads and source IDs; record missing or truncated input; ensure generated classification and summary remain explicitly unverified until checked. Start with clean prompts, explicit failures and deterministic validations. Do NOT promote the full Sealed / Grounded / Exploratory policy system to an immediate build requirement. Plan: https://docs.google.com/document/d/1ZCyfA5ZPnjdra278vxhKV6skRjvhtkeA11C6yKwKbyY/edit
+The first realistic proving ground for context isolation is the planned local Google Docs Library Indexer. Summarize one document/chunk at a time using only authorized payloads and source IDs; record missing or truncated input; ensure generated classification and summary remain explicitly unverified until checked. Start with clean prompts, explicit failures and deterministic validations. Do NOT promote the full Sealed / Grounded / Exploratory policy system to an immediate build requirement. Plan: [REDACTED-DRIVE-LOCATOR]

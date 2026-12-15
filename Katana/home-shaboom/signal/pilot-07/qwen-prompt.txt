@@ -76,6 +76,6 @@ This is an application milestone, not authorization to run a bulk ingestion or r
 
 
 REFERENCES
-Authoritative checkpoint: https://docs.google.com/document/d/1ObcKjo5CP8UnW8kMwmKMm-CWgXuCs4zBwDbyetzdXfY/edit
-Context Isolation draft: https://docs.google.com/document/d/1AJ9ctlr6xFgd-R0fbadw7Glbr-DduxmXUTYjdbtfBV0/edit
-Phase 1 ingestion notes: https://docs.google.com/document/d/1hH5sKP4jYmNe04c1gqqWMpDJNjFBHE7r40s9i5EzJlY/edit
+Authoritative checkpoint: [REDACTED-DRIVE-LOCATOR]
+Context Isolation draft: [REDACTED-DRIVE-LOCATOR]
+Phase 1 ingestion notes: [REDACTED-DRIVE-LOCATOR]
