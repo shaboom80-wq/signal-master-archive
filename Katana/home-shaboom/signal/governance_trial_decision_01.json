@@ -1,0 +1,21 @@
+{
+  "contract_version": 1,
+  "request_id": "pilot-trial-human-reject-01",
+  "actor": "shaboom",
+  "operation": "decision",
+  "decisions": [
+    {
+      "item_id": "d937c41e-d00b-5d48-8f1c-9229ceae4f82",
+      "document_id": "6d592b3b-27de-5671-be16-c8d924509de8",
+      "vocabulary_id": "c7bab877-c06f-5330-9a10-408dba7913c7",
+      "create_item": false,
+      "state": "rejected",
+      "reason": "Controlled human-authority test on disposable pilot",
+      "expected_human_event_id": null,
+      "evidence_assertion_ids": [
+        "68382e34-d117-575a-ba10-92df3ecebe72",
+        "8f207294-30d9-5186-bbe9-28d9784b1c0a"
+      ]
+    }
+  ]
+}

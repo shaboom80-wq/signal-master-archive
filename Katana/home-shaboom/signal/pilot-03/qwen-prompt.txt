@@ -1,0 +1,45 @@
+THE SIGNAL | DOCUMENT COMPREHENSION TEST 02
+
+You are analyzing one source document. This is a comprehension benchmark, not a request to perform the procedure.
+Original document title: Logitech MX Keys Mini Hard Reset Procedure
+
+TASK:
+1. Suggest a concise descriptive title based on the content only if the original title is missing. Otherwise preserve the original title exactly.
+2. Identify the central subject in one sentence.
+3. Summarize the document in 2-4 sentences.
+4. Identify up to three specific pieces of supporting evidence.
+5. State meaningful uncertainty, omissions, or limitations.
+
+RULES:
+- Use only the supplied document; do not claim the instructions were independently verified.
+- Distinguish a hardware factory reset from a settings-only reset.
+- Distinguish what the document instructs from what actually occurred.
+- Do not invent sources, results, or information.
+- Do not propose software changes or unrelated improvements.
+- Return only the requested analysis, labeling original title, central subject, summary, supporting evidence, and uncertainty.
+
+SOURCE DOCUMENT:
+Logitech MX Keys Mini Hard Reset Procedure
+Performing a hard (factory) reset on the Logitech MX Keys Mini clears all paired Easy-Switch channels and restores the keyboard to its out-of-the-box factory state. Use this procedure if your keyboard is experiencing Bluetooth pairing failures, lag when switching between devices, or unresponsive keys.
+Method 1: Hardware Key Sequence (Hard / Factory Reset)
+Follow these steps to perform a full hardware reset directly on the keyboard (Ernest Ojeh Guide, Logitech Community Support):
+Unpair from Host Devices: Open the Bluetooth settings on your computer, tablet, or phone and remove ("Forget") the MX Keys Mini from your paired devices list.
+Power Cycle the Keyboard: Turn the keyboard OFF and then back ON using the power switch on the top edge of the keyboard.
+Enter the Reset Key Sequence: Press and release the following keys sequentially in exact order (Video Walkthrough):
+Press Esc, then press O
+Press Esc, then press O
+Press Esc, then press B
+Verify Indicator Lights: The backlight and all three Easy-Switch channel LEDs (F1, F2, F3) will blink rapidly multiple times to confirm the reset command was accepted.
+Restart to Complete Reset: Turn the keyboard power switch OFF, wait a moment, and turn it back ON.
+Confirm Pairing Mode: Once powered back on, all previously saved Easy-Switch profiles are erased, and Easy-Switch Channel 1 (F1) will blink rapidly, indicating the keyboard is ready to pair. (If the LEDs do not blink during step 4, repeat the key sequence carefully.)
+Method 2: Resetting Customizations via Logi Options+
+If your keyboard is still connected to your computer and you only need to reset custom key assignments, shortcuts, or backlighting settings without clearing your Bluetooth pairings (Logitech Reset Guide, Logi Options+ Tutorial):
+Open the Logi Options+ application on your computer.
+Select your MX Keys Mini from the device dashboard.
+Click More Settings (the gear icon).
+Select Restore factory settings (or Reset to default settings) and confirm.
+Re-Pairing Your MX Keys Mini After a Reset
+Once the hard reset is complete and Easy-Switch Channel 1 is blinking rapidly, reconnect your keyboard (Logitech Sync Setup Guide):
+Via Bluetooth: Open your device's Bluetooth settings, select MX Keys Mini from the list of available devices, type the onscreen pairing code on your MX Keys Mini, and press Enter. Upon pairing, the Easy-Switch LED glows steady for 5 seconds before turning off.
+Via Logi Bolt USB Receiver: Plug the Logi Bolt receiver into your computer, open Logi Options+, and select Add devices > Setup Logi Bolt device (Troubleshooting Guide).
+Pairing Additional Channels (F2 / F3): Press and hold Easy-Switch Channel 2 (F2) or Channel 3 (F3) for 3 seconds until the LED blinks rapidly to enter discoverable mode for a second or third device.

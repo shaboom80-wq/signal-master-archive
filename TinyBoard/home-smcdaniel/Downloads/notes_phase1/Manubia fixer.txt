@@ -1,0 +1,38 @@
+﻿Manubia fixer - Red Magic 9 Pro Screen Repair Protocol
+This document outlines the complete DIY repair strategy, parts sourcing, and teardown traps for the ZTE Nubia Red Magic 9 Pro (NX769J). Because of US supply chain issues and high out-of-warranty costs from Nubia, replacing the screen yourself using an OEM AMOLED assembly and a precise heat pad is the most efficient and cost-effective route.
+
+
+1. Parts & Tool Sourcing
+Item
+	Est. Cost
+	Link / Source
+ 
+	OEM AMOLED Display + Digitizer (NX769J)
+	$100 - $130
+	AliExpress OEM Assembly
+	OEM Battery Back Cover / Glass
+	$24.80
+	Vopmart Original Cover
+	Mini CPB300 Heating Pad
+	$65.30
+	Parts4Cells CPB300 (via eBay)
+	15ML B-7000 Industrial Glue Adhesive
+	$5.96
+	B-7000 Glue (via Walmart)
+	
+
+2. Critical Traps & Warnings
+* The ZTE Panel Lottery: Before applying any adhesive, connect the new AMOLED flex cable to the motherboard, boot the phone, and test the screen in a dark room at low brightness. Check for a red tint, green lines, or static noise.
+* The Under-Display Camera (UDC) Dust Trap: A single speck of dust on the transparent screen cutout or the front camera lens will permanently ruin front-facing images. Perform the final screen glue-up in a steamy bathroom to drop airborne dust particles.
+* The Hidden Fixing Screw: Near the battery BTB connector on the motherboard, there is a small piece of yellow adhesive tape. A hidden fixing screw lies beneath it. Prying the motherboard without removing this screw will snap the PCB.
+* The Headphone Jack Tension: The FPC ribbon for the headphone jack sits tightly between the front and ultra-wide camera modules. A slip of your spudger will tear it. If this happens, you will lose the jack until you install a replacement module.
+* Tolerance Clearance: The aluminum frame must be scraped raw. Any microscopic glass shards or old adhesive will cause the new OLED to snap upon clamping.
+
+
+3. Execution Sequence
+1. Breach the Back Glass: Set the CPB300 heating pad to 80°C. Heat the phone for 5-10 minutes. Use a suction cup and pick to cut the perimeter adhesive. Do not insert the pick deep enough to cut the fan wires or LED ribbons.
+2. Strip the Internals: Remove the motherboard shield, the cooling fan, the air ducts, and the bottom sub-board. Keep every screw perfectly organized. Mismatched screws can puncture the motherboard.
+3. Kill the Power: Always disconnect the battery flex cable first. Once the board is dead, unplug the main display flex cable.
+4. Fry the Front: Flip the device onto the heat pad. Carve the shattered AMOLED out of the frame using heat and spudgers. Scrape the aluminum channel completely clean.
+5. Dry Test: Plug in the new AMOLED display and the battery. Boot the device and verify the panel quality. Disconnect the battery again before proceeding.
+6. Glue and Clamp: Run an unbroken bead of B-7000 glue around the frame. Seat the new display, route the flex cable, and apply even clamping pressure. Let the device cure for 12 to 24 hours.

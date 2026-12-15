@@ -1,0 +1,38 @@
+﻿# Git Status + Next Session Starting Point
+**Date:** June 22, 2026
+
+
+## What We Did Today
+- Created Obsidian vault at `\~/Documents/Obsidian-Vault`
+- Set up the 6-folder structure (00-Inbox through 05-Daily-Notes)
+- Installed Obsidian Git plugin via Flatpak + Flatseal
+- Successfully initialized Git repo and made first commit (10 files)
+- Ran into author identity + path quirks in terminal
+- Decided to pause Git work for now because the source control panel felt cluttered
+
+
+## Current Git Standing
+- Local repo is initialized and first commit exists
+- Git plugin is installed and basically working
+- We stopped before setting up a remote (GitHub) or cleaning up `.gitignore`
+- Workspace.json was showing as modified (normal behavior)
+
+
+## Next Session Starting Point (Recommended)
+When I come back, I have two clean options:
+
+
+**Option A (Recommended for now):**  
+Jump straight into **Ollama + Distrobox LLM stack** on Bazzite. This aligns with my AI stack project and feels more exciting than fighting Git right now.
+
+
+**Option B:**  
+Finish the Git setup cleanly (proper `.gitignore`, remote repo on GitHub, and hide the source control panel) so the vault is properly versioned before going deeper into other projects.
+
+
+## Current Priority
+Start laying down **Ollama** and begin building a **Distrobox container** for an LLM stack.
+
+
+---
+*Note to future me: Keep it simple. Don’t over-engineer the Git setup until I actually need multi-device sync or serious rollback.*

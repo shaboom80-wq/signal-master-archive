@@ -1,0 +1,27 @@
+Build v0.1 of the Python script described in the blueprint below. Implement all four functions fully so the script runs end to end. Use only the Python standard library. Put the whole script in one file. After the code, list any decisions you made that the blueprint didn't specify.
+
+# The Signal Phase 1: Note-Ingestion Script Blueprint
+
+## Goal & Scope
+Walk a folder of exported notes and produce a human-readable report — file counts, per-file stats, basic structure — as a first look at the note collection, before any Obsidian conversion happens. Scope stays narrow: this phase is about file I/O, string handling, and exception handling, not integrations.
+
+## Source & Format Handling
+Notes come from a local folder only, exported ahead of time — Google Docs as .txt/.md, Keep via Google Takeout. No live Drive API calls in this phase. Only .txt and .md files are parsed. Any other extension is logged with its filename and skipped, never force-parsed.
+
+## Tooling & Error Handling
+File discovery uses pathlib.Path(directory).rglob(), not os.walk. Encoding failures are caught explicitly with try/except UnicodeDecodeError — the filename and reason get logged, then the file is skipped. errors='replace' is deliberately avoided: silently substituting characters would hide the exact failures this phase is meant to surface.
+
+## Output
+v0.1 writes a plain-text report, readable directly by a human. JSON structuring is a deliberate v0.2 refactor, not part of this pass.
+
+## Explicitly Excluded from v0.1
+- Spell-checking
+- Drive API authentication and live fetching
+- Writing directly into Obsidian
+- Any LLM involvement
+
+## Script Structure
+1. find_notes() — discover .txt/.md files via rglob(); log and skip anything else
+2. read_note() — read with UTF-8; catch and log UnicodeDecodeError, return None on failure
+3. analyze_note() — extract whatever stats matter (word count, line count, a title guess)
+4. build_report() — tie the above together and write results to report.txt

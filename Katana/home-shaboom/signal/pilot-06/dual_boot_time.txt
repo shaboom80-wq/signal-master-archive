@@ -1,0 +1,19 @@
+Resolving Dual-Boot Time Discrepancies
+When dual-booting between Windows and Unix-based operating systems (such as Linux or macOS), you may notice that the system clock shows the incorrect time whenever you switch between operating systems.
+Cause of the Issue
+This discrepancy occurs because of how each operating system interprets the computer's Hardware Clock (RTC):
+
+
+* Linux/macOS interprets the hardware clock as UTC (Coordinated Universal Time) by default and applies the local time zone offset in software.
+* Windows assumes the hardware clock is set to Local Time.
+
+
+Every time you switch systems, Windows resets the hardware clock to local time, causing the non-Windows OS to shift time, or vice-versa.
+Solution: Configure Windows to Use UTC
+To resolve this issue, configure Windows to interpret the Real-Time Clock as UTC by updating the Registry.
+Command Execution
+Open Command Prompt or PowerShell as an Administrator in Windows and execute the following command:reg add "HKEY_LOCAL_MACHINE\System\CurrentControlSet\Control\TimeZoneInformation" /v RealTimeIsUniversal /d 1 /t REG_DWORD /f
+Verification Steps
+1. Save any open work and restart your computer.
+2. Boot into Windows, verify that the time is correct, and synchronize it via Windows Settings if needed.
+3. Reboot into your second operating system to confirm the time matches accurately.

@@ -1,0 +1,15 @@
+1. **Document Title:** Flatpak Hang Fix
+
+2. **Central Subject:** The document provides troubleshooting steps to resolve issues where updates hang during the Flatpak installation process.
+
+3. **Summary:** The document describes a series of terminal commands to address hang-ups that occur when updating software via Flatpak or software centers like Discover or Bazaar. It also mentions an alternative solution for hangs that occur during the core OS image pull, suggesting to restart the OSTree daemon.
+
+4. **Supporting Evidence:**
+   - **Command 1:** Restart the Flatpak Daemon using `sudo systemctl restart flatpak-system-helper.service`.
+   - **Command 2:** Repair the local state with `flatpak repair`.
+   - **Command 3:** Remove orphaned dependencies with `flatpak uninstall --unused`.
+
+5. **Uncertainty, Omissions, or Limitations:**
+   - The document does not specify the exact conditions under which the OSTree daemon might hang, limiting its applicability to core OS image pulls only.
+   - The effectiveness of the commands is not guaranteed and depends on the underlying issue causing the hang.
+   - The document does not address potential system-wide issues or provide a comprehensive solution for all types of software update hangs.

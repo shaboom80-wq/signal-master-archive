@@ -1,0 +1,19 @@
+### Title
+THE SIGNAL | Library Indexer — First Practical Mission v0.1
+
+### Central Subject
+The document outlines the design, implementation plan, and architecture for a project to inventory, identify, summarize, categorize, search, and organize a user's Google Docs library using a local LLM stack.
+
+### Summary
+This document describes the first practical mission for indexing a user's Google Docs library. The mission involves using local LLMs to process the documents for inventory, summarization, categorization, and storage in a local SQLite database. The project aims to maintain the original documents while providing a searchable and organized catalog. The implementation is planned in phases, starting with inventory and summarization, and includes safeguards to ensure data integrity and user control.
+
+### Supporting Evidence
+1. **Architecture Diagram**: The document outlines the flow from Google Docs through the Katana API, Tiny Board/Ollama for local summarization, and a local SQLite catalog for storage.
+2. **Implementation Phases**: The document specifies five phases, including inventory, summarization, storage, search, and organization, with detailed steps for each.
+3. **Design Safeguards**: The document lists several safeguards to ensure that the original source files remain unchanged, that the model operates within explicit instructions, and that operations are logged and controlled.
+
+### Uncertainty, Omissions, or Limitations
+- **User Authorization**: The document mentions that changes to Google Drive will only be made after explicit authorization, but it does not specify how this authorization will be implemented.
+- **Non-Native PDFs**: The document notes that handling non-native PDFs is an open decision, indicating that this aspect has not been fully addressed.
+- **Search and Organization**: While the document outlines plans for search and organization, it does not provide specific details on how these functionalities will be implemented or benchmarked.
+- **Scalability**: The document does not address the scalability of the system beyond the initial ten-document test set, which raises questions about its ability to handle larger libraries.

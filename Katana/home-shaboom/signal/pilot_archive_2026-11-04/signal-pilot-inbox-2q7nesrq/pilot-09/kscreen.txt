@@ -1,0 +1,4 @@
+kscreen-doctor output.DP-2.disable output.DP-2.enable output.DP-2.mode.5 output.DP-2.position.1920,0 output.eDP-1.position.0,0
+
+
+kscreen-doctor output.DP-2.disable output.DP-2.enable output.DP-2.mode.5 output.DP-2.position.1920,0 output.DP-2.replicationsource.0 output.eDP-1.position.0,0

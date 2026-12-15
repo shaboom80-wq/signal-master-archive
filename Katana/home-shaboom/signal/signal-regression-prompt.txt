@@ -1,0 +1,7 @@
+Your previous fix eliminated the empty-directory crash.
+However, an empty directory now produces no report.txt.
+Fix this regression. Empty directories must produce a report showing zero files.
+Preserve all existing functionality.
+Make the smallest reasonable change.
+No new features, dependencies, or unnecessary abstractions.
+Return the complete corrected Python script in one code block.

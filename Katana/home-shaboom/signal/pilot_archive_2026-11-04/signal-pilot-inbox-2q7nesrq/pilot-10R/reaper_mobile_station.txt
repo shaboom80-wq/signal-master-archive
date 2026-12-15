@@ -1,0 +1,140 @@
+I'm# Bazzite ROG MOBILE RECORDING STATION mk. Ii (Reaper)
+**Date:** 2026-07-18 13:41 EDT
+**TAG:** Tiny Board
+### 1. One-Time System Privileges
+Add user to the audio group:
+sudo usermod -aG audio $USER
+Create the real-time limits file:
+```bash
+echo '@audio - rtprio 95
+@audio - memlock unlimited
+@audio - nice -15' | sudo tee /etc/security/limits.d/audio.conf
+
+
+```
+*Log out and back in (or reboot) after running these commands.*
+### 2. PipeWire Low-Latency Configuration
+Create the config directories:
+mkdir -p ~/.config/pipewire/pipewire.conf.d
+mkdir -p ~/.config/pipewire/jack.conf.d
+Apply low-latency clock settings:
+```bash
+cat > ~/.config/pipewire/pipewire.conf.d/10-low-latency.conf << 'EOF'
+context.properties = {
+    default.clock.rate          = 48000
+    default.clock.allowed-rates = [ 44100 48000 ]
+    default.clock.quantum       = 128
+    default.clock.min-quantum   = 64
+    default.clock.max-quantum   = 1024
+}
+EOF
+
+
+```
+Apply the Reaper-specific JACK rule:
+```bash
+cat > ~/.config/pipewire/jack.conf.d/10-reaper.conf << 'EOF'
+jack.rules = [
+    {
+        matches = [
+            { client.name = "REAPER" }
+            { application.process.binary = "reaper" }
+        ]
+        actions = {
+            update-props = {
+                node.latency       = 128/48000
+                node.rate          = 1/48000
+                node.quantum       = 128/48000
+                node.lock-quantum  = true
+                node.force-quantum = 128
+            }
+        }
+    }
+]
+EOF
+
+
+```
+Restart PipeWire to apply changes:
+systemctl --user restart pipewire pipewire-pulse wireplumber
+### 3. Install Helper Tools (Flatpak)
+flatpak install flathub org.pulseaudio.pavucontrol
+flatpak install flathub org.rncbc.qpwgraph
+### 4. Reaper Launch Script
+Create the bin directory:
+mkdir -p ~/bin
+Create the launch script:
+```bash
+cat > ~/bin/reaper-pw << 'EOF'
+#!/bin/bash
+export PIPEWIRE_LATENCY=128/48000
+exec pw-jack reaper
+EOF
+
+
+```
+Make the script executable:
+chmod +x ~/bin/reaper-pw
+### 5. Hardware Connection (iRig Pro Duo)
+ * Connect the interface directly to a USB-C port (no hubs).
+ * Plug the guitar into either 1/4" instrument input.
+ * Use the hardware Direct Monitor switch for zero-latency monitoring.
+ * Set the input gain so LEDs stay green/yellow on peaks.
+### 6. Quick Verification Commands
+ * Check USB recognition: lsusb | grep -i multimedia
+ * List audio devices: aplay -l
+ * Check PipeWire status: wpctl status
+### 7. Reaper Device Settings
+ * **Audio system:** JACK
+ * **Input channels:** 2
+ * **Output channels:** 2
+ * **Sample rate:** 48000
+### 8. Performance Note
+Set the hardware to Performance or Turbo mode before starting the session to prevent CPU throttling and xruns.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+grep -E '^audio:' /usr/lib/group | sudo tee -a /etc/group
+
+
+sudo usermod -aG audio $USER
+
+
+flatpak install com.github.wwmm.easyeffects
+flatpak run com.github.wwmm.easyeffects
+
+
+
+
+flatpak run org.rncbc.qpwgrapgh
+flatpak install flathub org.rncbc.qpwgraph
+
+
+flatpak run --env=QT_QPA_PLATFORM=xcb org.rncbc.qpwgraph
+
+
+flatpak run --env=QT_QPA_PLATFORM=xcb com.github.wwmm.easyeffects
+
+
+flatpak override --user --socket=x11 --socket=wayland com.github.wwmm.easyeffects
+
+
+flatpak run --env=QT_QPA_PLATFORM=xcb com.github.wwmm.easyeffects
+
+
+flatpak override --user --share=ipc com.github.wwmm.easyeffects

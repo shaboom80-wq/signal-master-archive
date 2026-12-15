@@ -1,0 +1,105 @@
+You are correcting an existing Python program called The Signal v0.3.
+
+TASK:
+Produce a complete revised version of the supplied source code.
+
+Fix ONLY these two correctness defects:
+
+1. The report header currently uses notes[0].parent, which may identify a nested folder instead of the user-selected scan root. Pass the selected root directory explicitly into the report-building function and display that directory correctly, including when no notes exist.
+
+2. The program writes report.txt into the current working directory. When that file falls within the selected scan directory, subsequent runs may treat it as an input note. Exclude ONLY the generated report's exact path from discovery. Do not exclude other files merely named report.txt elsewhere.
+
+REQUIREMENTS:
+- Preserve pathlib.Path.rglob() discovery.
+- Preserve .txt and .md support.
+- Preserve unsupported-extension logging.
+- Preserve UTF-8 decoding and UnicodeDecodeError handling.
+- Preserve line counts, word counts, and title guessing.
+- Preserve human-readable report.txt output.
+- Preserve empty-directory report generation.
+- Use only the Python standard library.
+- Keep the implementation in one Python file.
+- Make the smallest reasonable changes.
+- Do not introduce unrelated improvements or refactoring.
+- Do not change the report output location.
+- Return complete executable Python source code only.
+- Do not include Markdown fences or explanations.
+
+EXISTING SOURCE:
+from pathlib import Path
+import re
+
+def find_notes(directory):
+    """
+    Discover .txt/.md files via rglob() in the given directory.
+    Log and skip anything else.
+    """
+    notes = []
+    for path in Path(directory).rglob('*'):
+        if path.is_file() and path.suffix.lower() in ['.txt', '.md']:
+            notes.append(path)
+        elif path.is_file():
+            print(f"Skipping file: {path} (Unsupported extension)")
+    return notes
+
+def read_note(file_path):
+    """
+    Read a note with UTF-8 encoding.
+    Catch and log UnicodeDecodeError, return None on failure.
+    """
+    try:
+        with open(file_path, 'r', encoding='utf-8') as file:
+            content = file.read()
+        return content
+    except UnicodeDecodeError as e:
+        print(f"Failed to decode {file_path}: {e}")
+        return None
+
+def analyze_note(content):
+    """
+    Extract stats from the note content: word count, line count, and a title guess.
+    """
+    if content is None:
+        return None
+
+    line_count = len(content.splitlines())
+    word_count = len(re.findall(r'\w+', content))
+    title_guess = re.search(r'^# (.+)$', content, re.MULTILINE)
+    title_guess = title_guess.group(1) if title_guess else "No Title"
+
+    return {
+        'line_count': line_count,
+        'word_count': word_count,
+        'title_guess': title_guess
+    }
+
+def build_report(notes):
+    """
+    Tie the above together and write results to report.txt.
+    """
+    report_content = f"Report for notes in directory: {notes[0].parent if notes else 'Empty directory'}\n\n"
+    report_content += f"Total files: {len(notes)}\n\n"
+    
+    if notes:
+        report_content += "Details of each file:\n"
+        for note in notes:
+            content = read_note(note)
+            analysis = analyze_note(content)
+            if analysis:
+                report_content += f"File: {note.name}\n"
+                report_content += f"  - Lines: {analysis['line_count']}\n"
+                report_content += f"  - Words: {analysis['word_count']}\n"
+                report_content += f"  - Title Guess: {analysis['title_guess']}\n"
+            else:
+                report_content += f"File: {note.name} (Failed to analyze)\n"
+    else:
+        report_content += "No files found in the directory.\n"
+
+    with open('report.txt', 'w', encoding='utf-8') as report_file:
+        report_file.write(report_content)
+
+# Main execution
+if __name__ == "__main__":
+    directory = input("Enter the directory path: ")
+    notes = find_notes(directory)
+    build_report(notes)

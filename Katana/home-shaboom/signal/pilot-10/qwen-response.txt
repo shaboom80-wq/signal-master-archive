@@ -1,0 +1,18 @@
+1. **Preserve the original document title exactly.**
+   - MX Mini Reset
+
+2. **Identify the document's central subject in one sentence.**
+   - The document provides instructions on how to perform a factory reset and re-pairing process for the MX KEYS MINI keyboard when Easy-Switch channels are not activating properly.
+
+3. **Summarize the document in 2-4 sentences.**
+   - The MX KEYS MINI keyboard may fail to activate Easy-Switch channels due to a mismatch in saved pairings. The document outlines a factory reset sequence involving specific key presses followed by a power cycle. After resetting, the keyboard must be re-paired to all devices previously connected. Additionally, it offers a method for pairing the keyboard using a Linux terminal to avoid issues with the Bluetooth applet.
+
+4. **Identify up to three specific pieces of supporting evidence.**
+   - The factory reset sequence requires pressing Esc, O, Esc, O, Esc, B in order, followed by a power cycle.
+   - The pairing from the terminal (Linux Mint) involves using the `bluetoothctl` command to scan for the keyboard's address, pair it, and then trust the device.
+   - Deleting any stale "MX Keys Mini" entries from other devices' Bluetooth device lists is necessary before re-pairing them.
+
+5. **State meaningful uncertainty, omissions, or limitations.**
+   - The document does not specify potential issues or complications that might arise during the factory reset or pairing process.
+   - It does not provide troubleshooting steps for scenarios beyond the Easy-Switch channel failure described.
+   - The document assumes familiarity with Linux terminal commands and Bluetooth pairing procedures, which may be unfamiliar to some users.

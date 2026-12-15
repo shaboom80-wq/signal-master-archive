@@ -1,0 +1,25 @@
+THE SIGNAL | DOCUMENT COMPREHENSION TEST 08
+
+You are analyzing one source document.
+Original document title: Kscreen
+
+TASK:
+1. Preserve the original document title exactly.
+2. Identify the document's central subject in one sentence.
+3. Summarize the document in 2-4 sentences.
+4. Identify up to three specific pieces of supporting evidence.
+5. State meaningful uncertainty, omissions, or limitations.
+
+RULES:
+- Use only the supplied document.
+- Distinguish facts from inferences.
+- Do not invent information, intentions, system state, or successful execution.
+- Do not execute, recommend, or revise the commands.
+- Do not propose software changes or additional features.
+- Return only the requested analysis.
+
+SOURCE DOCUMENT:
+kscreen-doctor output.DP-2.disable output.DP-2.enable output.DP-2.mode.5 output.DP-2.position.1920,0 output.eDP-1.position.0,0
+
+
+kscreen-doctor output.DP-2.disable output.DP-2.enable output.DP-2.mode.5 output.DP-2.position.1920,0 output.DP-2.replicationsource.0 output.eDP-1.position.0,0

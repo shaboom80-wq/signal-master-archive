@@ -1,0 +1,15 @@
+﻿Bash Commands for Bazzite
+This document serves as a reference for essential Bazzite and rpm-ostree management commands.
+System Management
+Action
+	Command
+	Remove packages (e.g., Firefox/Thunderbird)
+	rpm-ostree override remove [package_name]
+	Reset overrides
+	rpm-ostree override reset [package_name]
+	Utility Installation
+* Install via Flatpak:
+flatpak install flathub [app_id]
+Cleanup
+   * Remove user configuration folders:
+rm -rf ~/.mozilla ~/.cache/mozilla ~/.thunderbird

@@ -1,0 +1,60 @@
+THE SIGNAL | LIBRARY INDEXER — FIRST PRACTICAL MISSION v0.1
+Status: Approved project goal; implementation planned, not completed
+Date: October 26, 2026
+
+
+MISSION
+Use the local LLM stack to inventory, identify, summarize, categorize, search, and eventually organize the user's Google Docs library, storing the results locally while preserving the originals.
+
+
+ARCHITECTURE
+Google Drive / Docs (read-only source of truth initially)
+             ↓ authenticated ingestion
+Katana / The Signal API (fetch, extract, source IDs, validation, logs)
+             ↓ narrowly scoped document payloads
+Tiny Board / Ollama (local summarization, categorization, structured output)
+             ↓ verified record
+Local SQLite catalog (document IDs, versions, summary, tags, review status)
+             ↓
+Review queue (proposed renames, moves, duplicate candidates)
+             ↓ user approval
+Optional Google Drive changes only after explicit authorization
+
+
+IMPLEMENTATION PHASES
+1. Inventory — enumerate accessible files, stable Drive IDs, types, titles, locations and timestamps; log unsupported types. Build a small ten-document test set.
+2. Summarize — send each document or bounded chunk through local Ollama. Produce a grounded summary, descriptive category, tags and unknowns. Never claim a summary came from sources not supplied.
+3. Store — save metadata and generated summaries in a local SQLite database; retain source IDs, document revision or timestamp, content hash where feasible, model/version and processing status. Separate original data from generated interpretations.
+4. Search — begin with deterministic filters / SQLite text search. Add EmbeddingGemma and vector retrieval when needed and benchmark their value.
+5. Organize — generate proposals for renaming, foldering and duplicate handling; require user review before any mutation. Never automatically delete or move originals.
+
+
+FIRST ACCEPTANCE TEST
+Ten varied documents; all ten inventoried, independently processed or explicitly marked failed, correctly linked to real Drive IDs, persisted to local storage, and retrieved again. No silent truncation. Errors logged. No source modifications.
+
+
+DESIGN SAFEGUARDS
+• Source files remain unchanged during first phases.
+• The model receives only the selected document/chunk and explicit instructions; avoid unrelated conversation history.
+• A clean prompt does not remove pretrained knowledge: model statements require source anchoring and targeted validation.
+• Insufficient access, missing text, OCR-only content, encoding errors or very long files must be flagged, not fabricated.
+• Chunk long documents and record coverage; version results so reprocessing happens on change.
+• Keep Google credentials and tokens outside prompts and local model context; restrict access and log operations.
+• Format validity is not factual validity: verify file IDs, output schema, source pointers, coverage and defined invariants.
+• One heavyweight resident at a time initially; benchmark actual memory instead of assuming disk model size equals VRAM use.
+• Keep v0.4 accepted code intact. Extend by small reproducible stages with regression tests.
+• Preserve the earlier ambition of exporting or organizing notes for Obsidian as a potential downstream destination; format and synchronization plan are not yet decided.
+
+
+OPEN DECISIONS
+Read-only scope and permitted folders; how to handle non-native PDFs; SQLite full-text vs embeddings; local storage path; access to sensitive documents; taxonomy design; Obsidian export format; Drive update approval workflow.
+
+
+BOUNDARIES
+This is an application milestone, not authorization to run a bulk ingestion or reorganize the user's Drive today. Context isolation is a design influence, not a deployed guarantee. Behavioral tuning and domain-specific machining tasks remain deferred.
+
+
+REFERENCES
+Authoritative checkpoint: https://docs.google.com/document/d/1ObcKjo5CP8UnW8kMwmKMm-CWgXuCs4zBwDbyetzdXfY/edit
+Context Isolation draft: https://docs.google.com/document/d/1AJ9ctlr6xFgd-R0fbadw7Glbr-DduxmXUTYjdbtfBV0/edit
+Phase 1 ingestion notes: https://docs.google.com/document/d/1hH5sKP4jYmNe04c1gqqWMpDJNjFBHE7r40s9i5EzJlY/edit

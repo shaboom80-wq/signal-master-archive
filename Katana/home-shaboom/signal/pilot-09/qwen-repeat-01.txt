@@ -1,0 +1,18 @@
+1. **Preserve the original document title exactly.**
+   - Document Title: kscreen
+
+2. **Identify the document's central subject in one sentence.**
+   - The document details a series of commands related to configuring display settings using the kscreen utility.
+
+3. **Summarize the document in 2-4 sentences.**
+   - The document lists commands for enabling, disabling, and configuring display settings such as mode, position, and replication source for displays DP-2 and eDP-1. These commands appear to be part of a diagnostic or configuration output from the kscreen utility, which is used to manage display settings on Linux systems.
+
+4. **Identify up to three specific pieces of supporting evidence.**
+   - Command: `output.DP-2.disable` indicates that the display DP-2 is disabled.
+   - Command: `output.DP-2.mode.5` specifies that the mode for display DP-2 is set to 5.
+   - Command: `output.DP-2.position.1920,0` sets the position of display DP-2 to (1920,0).
+
+5. **State meaningful uncertainty, omissions, or limitations.**
+   - The document does not provide any context or explanation for why these specific commands are being executed or what the expected outcomes are.
+   - It is unclear what mode 5 corresponds to in terms of resolution or other display settings.
+   - The document does not include any information about the current state of the displays or any potential errors or warnings from the kscreen utility.

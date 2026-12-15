@@ -1,0 +1,18 @@
+Flashing Bazzite from Bazzite Installation Media Creation Log
+Date: May 29, 2026
+Target Hardware Profile: MSI Katana Laptop (Standard Desktop/Laptop, Nvidia Proprietary Driver Build, KDE Plasma Desktop Environment)
+Phase 1: Drive Identification & Prep
+Drive Identification: Ran lsblk to identify the target 32GB USB flash drive as device node /dev/sdc, containing active partition /dev/sdc1.
+Unmounting: Executed sudo umount /dev/sdc1 to release the system lock on the volume.
+Signature Wiping: Used sudo wipefs -a /dev/sdc to successfully erase old filesystem identifiers and DOS partition structures.
+Phase 2: Partitioning & Image Selection
+Partition Creation: Initialized sudo fdisk /dev/sdc, created a new primary partition (n), and verified the removal of old hidden vfat block signatures.
+Target OS Selection: Sourced the official Bazzite ISO configuration tailored explicitly for an MSI Katana laptop layout.
+Phase 3: File Isolation & Verification
+System Scan: Due to shell wildcard constraints, executed a target search across the home directory tree to pull the absolute file path:
+find /var/home/smcdaniel/ -name "bazzite-nvidia-open*.iso" 2>/dev/null
+Path Resolution: Successfully resolved the exact target file location as:
+/var/home/smcdaniel/Downloads/bazzite-nvidia-open-stable-live-amd64.iso
+Phase 4: Deployment Execution
+Flashing Command: Initiated low-level image deployment directly to the block device via:
+sudo dd if=/var/home/smcdaniel/Downloads/bazzite-nvidia-open-stable-live-amd64.iso of=/dev/sdc bs=4M status=progress oflag=sync

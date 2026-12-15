@@ -1,0 +1,5 @@
+Fix the empty-directory IndexError caused by notes[0].parent.
+Preserve all existing functionality.
+Make the smallest reasonable change.
+No new features, dependencies, or unnecessary abstractions.
+Return the complete corrected Python script in one code block.

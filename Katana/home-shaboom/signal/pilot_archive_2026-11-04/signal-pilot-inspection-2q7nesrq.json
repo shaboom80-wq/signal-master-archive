@@ -1,0 +1,1979 @@
+{
+  "tool": "The Signal Inspector",
+  "version": "0.1",
+  "report_version": 1,
+  "started_at": "2026-11-05T21:17:34.567926+00:00",
+  "source_batch": {
+    "path": "/tmp/signal-pilot-staging-2q7nesrq/2026-11-04_115836_338a6afe380c4a679d5020fb1a1c5628",
+    "collector_manifest": "/tmp/signal-pilot-staging-2q7nesrq/2026-11-04_115836_338a6afe380c4a679d5020fb1a1c5628/manifest.json",
+    "collector_manifest_sha256": "eccb70c503b10f8ebd9acc8e070fb4883a5a45a2c6bd061ba12542b308634933",
+    "batch_name": "2026-11-04_115836_338a6afe380c4a679d5020fb1a1c5628",
+    "collector_manifest_unchanged": true
+  },
+  "methods": {
+    "classification": "paragraph-domain-v1",
+    "domain_terms": {
+      "Linux": [
+        "bazzite",
+        "fedora",
+        "flatpak",
+        "kscreen",
+        "linux",
+        "ostree",
+        "systemd",
+        "ubuntu"
+      ],
+      "Hardware": [
+        "bios",
+        "bluetooth",
+        "cpu",
+        "keyboard",
+        "pairing",
+        "peripheral",
+        "ram",
+        "ryzen"
+      ],
+      "AI": [
+        "embeddings",
+        "inference",
+        "llm",
+        "models",
+        "ollama",
+        "pretrained",
+        "tokens",
+        "training"
+      ],
+      "Audio": [
+        "audio",
+        "guitar",
+        "jack",
+        "latency",
+        "microphone",
+        "pipewire",
+        "reaper",
+        "recording"
+      ]
+    },
+    "command_density": 0.6,
+    "paragraph_min_distinct_terms": 2,
+    "heading_weight": 2,
+    "dominance_margin": 1.5,
+    "overlap": "At least 2 shared normalized lines of 6+ words; shorter-line coverage >= 0.3"
+  },
+  "parameters": {
+    "max_text_bytes": 2097152,
+    "max_manifest_bytes": 33554432
+  },
+  "not_selected_by_collector": [],
+  "unexpected_batch_entries": [],
+  "files": [
+    {
+      "relative_path": "pilot-01/katana_bash.source.json",
+      "staged_path": "/tmp/signal-pilot-staging-2q7nesrq/2026-11-04_115836_338a6afe380c4a679d5020fb1a1c5628/files/pilot-01/katana_bash.source.json",
+      "original_source_path": "/tmp/signal-pilot-inbox-2q7nesrq/pilot-01/katana_bash.source.json",
+      "integrity": {
+        "status": "verified",
+        "expected_sha256": "3216e660207b9d0ae82fcb67ca1ff3fe9143dc46a774c4f6b8dc0e3f668e5366",
+        "actual_sha256": "3216e660207b9d0ae82fcb67ca1ff3fe9143dc46a774c4f6b8dc0e3f668e5366",
+        "size_bytes": 529
+      },
+      "content": {
+        "status": "examined",
+        "format": "JSON",
+        "characters": 529,
+        "lines": 10,
+        "complete": true,
+        "root_type": "dict",
+        "top_level_keys": [
+          "created_at",
+          "document_id",
+          "extraction_note",
+          "mime_type",
+          "modified_at",
+          "source_tab_id",
+          "source_url",
+          "title"
+        ],
+        "provenance": {
+          "title": "katana bash",
+          "document_id": "1v-cmd3LKn_KoF1D972Fjxsl5JX6HtYpLEuKcL7s0KcU",
+          "source_url": "https://docs.google.com/document/d/1v-cmd3LKn_KoF1D972Fjxsl5JX6HtYpLEuKcL7s0KcU/edit?usp=drivesdk",
+          "mime_type": "application/vnd.google-apps.document",
+          "created_at": "2026-10-27T22:04:14.076Z",
+          "modified_at": "2026-10-27T22:06:11.048Z",
+          "source_tab_id": "t.0",
+          "extraction_note": "Read-only Google Docs text extraction. Vertical tab character normalized to newline for plain-text format. Typos unchanged."
+        }
+      },
+      "inspector_classification": {
+        "category": "OTHER",
+        "status": "classified",
+        "reason": "Parsed provenance record; not treated as the document body",
+        "confidence": "limited",
+        "evidence": [
+          {
+            "format": "JSON provenance",
+            "fields": [
+              "created_at",
+              "document_id",
+              "extraction_note",
+              "mime_type",
+              "modified_at",
+              "source_tab_id",
+              "source_url",
+              "title"
+            ]
+          }
+        ],
+        "correctness_verified": false
+      },
+      "provenance": null,
+      "errors": [],
+      "human_review_reasons": [],
+      "collector_findings": {
+        "category": "OTHER",
+        "classification_reason": "No classification rule matched",
+        "classification_evidence": [],
+        "classification_verification": "not_independently_verified",
+        "analysis_status": "analyzed",
+        "errors": []
+      },
+      "comparison": {
+        "outcome": "not_applicable_provenance",
+        "agreement_proves_correctness": false
+      },
+      "human_review_required": false
+    },
+    {
+      "relative_path": "pilot-01/katana_bash.txt",
+      "staged_path": "/tmp/signal-pilot-staging-2q7nesrq/2026-11-04_115836_338a6afe380c4a679d5020fb1a1c5628/files/pilot-01/katana_bash.txt",
+      "original_source_path": "/tmp/signal-pilot-inbox-2q7nesrq/pilot-01/katana_bash.txt",
+      "integrity": {
+        "status": "verified",
+        "expected_sha256": "faf01cc19b3cf40d2aa89f70e3a02ae19bfe97d42aecd7e443ec78d656aa6d20",
+        "actual_sha256": "faf01cc19b3cf40d2aa89f70e3a02ae19bfe97d42aecd7e443ec78d656aa6d20",
+        "size_bytes": 73
+      },
+      "content": {
+        "status": "examined",
+        "format": "utf-8 text",
+        "characters": 73,
+        "lines": 2,
+        "complete": true
+      },
+      "inspector_classification": {
+        "category": "OTHER",
+        "status": "insufficient_evidence",
+        "reason": "No paragraph contains two distinct domain terms",
+        "confidence": "limited",
+        "evidence": [],
+        "correctness_verified": false
+      },
+      "provenance": {
+        "status": "examined",
+        "relative_path": "pilot-01/katana_bash.source.json",
+        "sha256": "3216e660207b9d0ae82fcb67ca1ff3fe9143dc46a774c4f6b8dc0e3f668e5366",
+        "metadata": {
+          "title": "katana bash",
+          "document_id": "1v-cmd3LKn_KoF1D972Fjxsl5JX6HtYpLEuKcL7s0KcU",
+          "source_url": "https://docs.google.com/document/d/1v-cmd3LKn_KoF1D972Fjxsl5JX6HtYpLEuKcL7s0KcU/edit?usp=drivesdk",
+          "mime_type": "application/vnd.google-apps.document",
+          "created_at": "2026-10-27T22:04:14.076Z",
+          "modified_at": "2026-10-27T22:06:11.048Z",
+          "source_tab_id": "t.0",
+          "extraction_note": "Read-only Google Docs text extraction. Vertical tab character normalized to newline for plain-text format. Typos unchanged."
+        },
+        "limitation": "Identity claims read from local bytes; remote authenticity not checked"
+      },
+      "errors": [],
+      "human_review_reasons": [
+        "No paragraph contains two distinct domain terms",
+        "Comparison: insufficient_evidence"
+      ],
+      "collector_findings": {
+        "category": "OTHER",
+        "classification_reason": "No classification rule matched",
+        "classification_evidence": [],
+        "classification_verification": "not_independently_verified",
+        "analysis_status": "analyzed",
+        "errors": []
+      },
+      "comparison": {
+        "outcome": "insufficient_evidence",
+        "agreement_proves_correctness": false
+      },
+      "human_review_required": true
+    },
+    {
+      "relative_path": "pilot-02/bazzite_flashing.source.json",
+      "staged_path": "/tmp/signal-pilot-staging-2q7nesrq/2026-11-04_115836_338a6afe380c4a679d5020fb1a1c5628/files/pilot-02/bazzite_flashing.source.json",
+      "original_source_path": "/tmp/signal-pilot-inbox-2q7nesrq/pilot-02/bazzite_flashing.source.json",
+      "integrity": {
+        "status": "verified",
+        "expected_sha256": "107f0a505c1076119e19e91369c0ef67c931ac1ceddf56c4ff8dd6f714987b75",
+        "actual_sha256": "107f0a505c1076119e19e91369c0ef67c931ac1ceddf56c4ff8dd6f714987b75",
+        "size_bytes": 567
+      },
+      "content": {
+        "status": "examined",
+        "format": "JSON",
+        "characters": 567,
+        "lines": 10,
+        "complete": true,
+        "root_type": "dict",
+        "top_level_keys": [
+          "created_at",
+          "document_id",
+          "extraction_note",
+          "mime_type",
+          "modified_at",
+          "source_tab_id",
+          "source_url",
+          "title"
+        ],
+        "provenance": {
+          "title": "flashing byzite from bazite",
+          "document_id": "16wXQk4IwgEtCafSfrQ5efmSr6eG6ETShb7aqbQVuC48",
+          "source_url": "https://docs.google.com/document/d/16wXQk4IwgEtCafSfrQ5efmSr6eG6ETShb7aqbQVuC48/edit?usp=drivesdk",
+          "mime_type": "application/vnd.google-apps.document",
+          "created_at": "2026-05-29T21:40:12.394Z",
+          "modified_at": "2026-05-29T21:40:13.278Z",
+          "source_tab_id": "t.0",
+          "extraction_note": "Read-only extraction. Google Docs paragraphs and internal vertical separators normalized to newlines. Formatting not preserved; wording retained."
+        }
+      },
+      "inspector_classification": {
+        "category": "OTHER",
+        "status": "classified",
+        "reason": "Parsed provenance record; not treated as the document body",
+        "confidence": "limited",
+        "evidence": [
+          {
+            "format": "JSON provenance",
+            "fields": [
+              "created_at",
+              "document_id",
+              "extraction_note",
+              "mime_type",
+              "modified_at",
+              "source_tab_id",
+              "source_url",
+              "title"
+            ]
+          }
+        ],
+        "correctness_verified": false
+      },
+      "provenance": null,
+      "errors": [],
+      "human_review_reasons": [],
+      "collector_findings": {
+        "category": "OTHER",
+        "classification_reason": "No classification rule matched",
+        "classification_evidence": [],
+        "classification_verification": "not_independently_verified",
+        "analysis_status": "analyzed",
+        "errors": []
+      },
+      "comparison": {
+        "outcome": "not_applicable_provenance",
+        "agreement_proves_correctness": false
+      },
+      "human_review_required": false
+    },
+    {
+      "relative_path": "pilot-02/bazzite_flashing.txt",
+      "staged_path": "/tmp/signal-pilot-staging-2q7nesrq/2026-11-04_115836_338a6afe380c4a679d5020fb1a1c5628/files/pilot-02/bazzite_flashing.txt",
+      "original_source_path": "/tmp/signal-pilot-inbox-2q7nesrq/pilot-02/bazzite_flashing.txt",
+      "integrity": {
+        "status": "verified",
+        "expected_sha256": "dba1f15820d220dc0b1995639afb551a877a05c19ec25a06f4b608f443b0f73f",
+        "actual_sha256": "dba1f15820d220dc0b1995639afb551a877a05c19ec25a06f4b608f443b0f73f",
+        "size_bytes": 1555
+      },
+      "content": {
+        "status": "examined",
+        "format": "utf-8 text",
+        "characters": 1555,
+        "lines": 18,
+        "complete": true
+      },
+      "inspector_classification": {
+        "category": "OTHER",
+        "status": "insufficient_evidence",
+        "reason": "No paragraph contains two distinct domain terms",
+        "confidence": "limited",
+        "evidence": [],
+        "correctness_verified": false
+      },
+      "provenance": {
+        "status": "examined",
+        "relative_path": "pilot-02/bazzite_flashing.source.json",
+        "sha256": "107f0a505c1076119e19e91369c0ef67c931ac1ceddf56c4ff8dd6f714987b75",
+        "metadata": {
+          "title": "flashing byzite from bazite",
+          "document_id": "16wXQk4IwgEtCafSfrQ5efmSr6eG6ETShb7aqbQVuC48",
+          "source_url": "https://docs.google.com/document/d/16wXQk4IwgEtCafSfrQ5efmSr6eG6ETShb7aqbQVuC48/edit?usp=drivesdk",
+          "mime_type": "application/vnd.google-apps.document",
+          "created_at": "2026-05-29T21:40:12.394Z",
+          "modified_at": "2026-05-29T21:40:13.278Z",
+          "source_tab_id": "t.0",
+          "extraction_note": "Read-only extraction. Google Docs paragraphs and internal vertical separators normalized to newlines. Formatting not preserved; wording retained."
+        },
+        "limitation": "Identity claims read from local bytes; remote authenticity not checked"
+      },
+      "errors": [],
+      "human_review_reasons": [
+        "No paragraph contains two distinct domain terms",
+        "Comparison: insufficient_evidence"
+      ],
+      "collector_findings": {
+        "category": "NEEDS_REVIEW",
+        "classification_reason": "Equal highest rule scores: Commands & Prompts, Linux",
+        "classification_evidence": [
+          {
+            "category": "Linux",
+            "matches": [
+              {
+                "pattern": "\\blinux\\b|\\bbazzite\\b|\\bubuntu\\b|\\bfedora\\b",
+                "matched_text": "Bazzite"
+              }
+            ]
+          },
+          {
+            "category": "Commands & Prompts",
+            "matches": [
+              {
+                "pattern": "^#!.*(?:bash|/sh)\\b|^\\s*(?:sudo|git|python3?|bash|printf|nano)\\s",
+                "matched_text": "sudo "
+              }
+            ]
+          }
+        ],
+        "classification_verification": "not_independently_verified",
+        "analysis_status": "analyzed",
+        "errors": []
+      },
+      "comparison": {
+        "outcome": "insufficient_evidence",
+        "agreement_proves_correctness": false
+      },
+      "human_review_required": true
+    },
+    {
+      "relative_path": "pilot-03/mx_keys_mini.source.json",
+      "staged_path": "/tmp/signal-pilot-staging-2q7nesrq/2026-11-04_115836_338a6afe380c4a679d5020fb1a1c5628/files/pilot-03/mx_keys_mini.source.json",
+      "original_source_path": "/tmp/signal-pilot-inbox-2q7nesrq/pilot-03/mx_keys_mini.source.json",
+      "integrity": {
+        "status": "verified",
+        "expected_sha256": "c1677b42e953e4ffb3ee933d95128fa3e7ed7e5f3eb4f6d1e978f84ee6c30833",
+        "actual_sha256": "c1677b42e953e4ffb3ee933d95128fa3e7ed7e5f3eb4f6d1e978f84ee6c30833",
+        "size_bytes": 512
+      },
+      "content": {
+        "status": "examined",
+        "format": "JSON",
+        "characters": 512,
+        "lines": 8,
+        "complete": true,
+        "root_type": "dict",
+        "top_level_keys": [
+          "document_id",
+          "extraction_note",
+          "mime_type",
+          "source_tab_id",
+          "source_url",
+          "title"
+        ],
+        "provenance": {
+          "title": "Logitech MX Keys Mini Hard Reset Procedure",
+          "document_id": "1x6nL84r2Y_x2Htz565ntlPE8mxEo6GijMtOLQiIC878",
+          "source_url": "https://docs.google.com/document/d/1x6nL84r2Y_x2Htz565ntlPE8mxEo6GijMtOLQiIC878/edit?usp=drivesdk",
+          "mime_type": "application/vnd.google-apps.document",
+          "source_tab_id": "t.0",
+          "extraction_note": "Read-only Google Docs retrieval; paragraph boundaries normalized to newline; list and heading formatting not encoded. No external verification of procedural claims."
+        }
+      },
+      "inspector_classification": {
+        "category": "OTHER",
+        "status": "classified",
+        "reason": "Parsed provenance record; not treated as the document body",
+        "confidence": "limited",
+        "evidence": [
+          {
+            "format": "JSON provenance",
+            "fields": [
+              "document_id",
+              "extraction_note",
+              "mime_type",
+              "source_tab_id",
+              "source_url",
+              "title"
+            ]
+          }
+        ],
+        "correctness_verified": false
+      },
+      "provenance": null,
+      "errors": [],
+      "human_review_reasons": [],
+      "collector_findings": {
+        "category": "Hardware",
+        "classification_reason": "Unique highest score (one point per matching rule)",
+        "classification_evidence": [
+          {
+            "category": "Hardware",
+            "matches": [
+              {
+                "pattern": "\\bbluetooth\\b|\\beasy-switch\\b|\\blogi(?:tech)?\\b",
+                "matched_text": "Logitech"
+              }
+            ]
+          }
+        ],
+        "classification_verification": "not_independently_verified",
+        "analysis_status": "analyzed",
+        "errors": []
+      },
+      "comparison": {
+        "outcome": "not_applicable_provenance",
+        "agreement_proves_correctness": false
+      },
+      "human_review_required": false
+    },
+    {
+      "relative_path": "pilot-03/mx_keys_mini.txt",
+      "staged_path": "/tmp/signal-pilot-staging-2q7nesrq/2026-11-04_115836_338a6afe380c4a679d5020fb1a1c5628/files/pilot-03/mx_keys_mini.txt",
+      "original_source_path": "/tmp/signal-pilot-inbox-2q7nesrq/pilot-03/mx_keys_mini.txt",
+      "integrity": {
+        "status": "verified",
+        "expected_sha256": "327659257b94fc9246b76d96ac652225efb301d04e6bcc6d2088e96f0c472264",
+        "actual_sha256": "327659257b94fc9246b76d96ac652225efb301d04e6bcc6d2088e96f0c472264",
+        "size_bytes": 2834
+      },
+      "content": {
+        "status": "examined",
+        "format": "utf-8 text",
+        "characters": 2834,
+        "lines": 24,
+        "complete": true
+      },
+      "inspector_classification": {
+        "category": "Hardware",
+        "status": "classified",
+        "reason": "Paragraph support plus heading weight; unique 1.5x winner",
+        "confidence": "moderate",
+        "evidence": [
+          {
+            "category": "Hardware",
+            "supporting_paragraphs": 1,
+            "examples": [
+              {
+                "paragraph": 1,
+                "terms": [
+                  "bluetooth",
+                  "keyboard",
+                  "pairing"
+                ],
+                "excerpt": "Logitech MX Keys Mini Hard Reset Procedure\nPerforming a hard (factory) reset on the Logitech MX Keys Mini clears all paired Easy-Switch channels and restores the keyboard to its out-of-the-box factory"
+              }
+            ],
+            "heading_terms": [],
+            "score": 1
+          }
+        ],
+        "correctness_verified": false
+      },
+      "provenance": {
+        "status": "examined",
+        "relative_path": "pilot-03/mx_keys_mini.source.json",
+        "sha256": "c1677b42e953e4ffb3ee933d95128fa3e7ed7e5f3eb4f6d1e978f84ee6c30833",
+        "metadata": {
+          "title": "Logitech MX Keys Mini Hard Reset Procedure",
+          "document_id": "1x6nL84r2Y_x2Htz565ntlPE8mxEo6GijMtOLQiIC878",
+          "source_url": "https://docs.google.com/document/d/1x6nL84r2Y_x2Htz565ntlPE8mxEo6GijMtOLQiIC878/edit?usp=drivesdk",
+          "mime_type": "application/vnd.google-apps.document",
+          "source_tab_id": "t.0",
+          "extraction_note": "Read-only Google Docs retrieval; paragraph boundaries normalized to newline; list and heading formatting not encoded. No external verification of procedural claims."
+        },
+        "limitation": "Identity claims read from local bytes; remote authenticity not checked"
+      },
+      "errors": [],
+      "human_review_reasons": [],
+      "collector_findings": {
+        "category": "Hardware",
+        "classification_reason": "Unique highest score (one point per matching rule)",
+        "classification_evidence": [
+          {
+            "category": "Hardware",
+            "matches": [
+              {
+                "pattern": "\\bkeyboard\\b|\\bmotherboard\\b|\\bperipheral\\b",
+                "matched_text": "keyboard"
+              },
+              {
+                "pattern": "\\bbluetooth\\b|\\beasy-switch\\b|\\blogi(?:tech)?\\b",
+                "matched_text": "Logitech"
+              }
+            ]
+          }
+        ],
+        "classification_verification": "not_independently_verified",
+        "analysis_status": "analyzed",
+        "errors": []
+      },
+      "comparison": {
+        "outcome": "agreement",
+        "agreement_proves_correctness": false
+      },
+      "human_review_required": false
+    },
+    {
+      "relative_path": "pilot-04/context_isolation.source.json",
+      "staged_path": "/tmp/signal-pilot-staging-2q7nesrq/2026-11-04_115836_338a6afe380c4a679d5020fb1a1c5628/files/pilot-04/context_isolation.source.json",
+      "original_source_path": "/tmp/signal-pilot-inbox-2q7nesrq/pilot-04/context_isolation.source.json",
+      "integrity": {
+        "status": "verified",
+        "expected_sha256": "954a0e7cfc913f3a53de53e7addfaacf1588ef6fd23cbf9f6480cdad75600598",
+        "actual_sha256": "954a0e7cfc913f3a53de53e7addfaacf1588ef6fd23cbf9f6480cdad75600598",
+        "size_bytes": 600
+      },
+      "content": {
+        "status": "examined",
+        "format": "JSON",
+        "characters": 598,
+        "lines": 10,
+        "complete": true,
+        "root_type": "dict",
+        "top_level_keys": [
+          "created_at",
+          "document_id",
+          "extraction_note",
+          "mime_type",
+          "modified_at",
+          "source_tab_id",
+          "source_url",
+          "title"
+        ],
+        "provenance": {
+          "title": "The Signal | Context Isolation & Evidence Integrity \u2014 Architecture Draft v0.1",
+          "document_id": "1AJ9ctlr6xFgd-R0fbadw7Glbr-DduxmXUTYjdbtfBV0",
+          "source_url": "https://docs.google.com/document/d/1AJ9ctlr6xFgd-R0fbadw7Glbr-DduxmXUTYjdbtfBV0/edit?usp=drivesdk",
+          "mime_type": "application/vnd.google-apps.document",
+          "created_at": "2026-10-26T04:38:26.347Z",
+          "modified_at": "2026-10-26T05:06:58.951Z",
+          "source_tab_id": "t.0",
+          "extraction_note": "Read-only Google Drive text/plain export. UTF-8 BOM removed and CRLF normalized to LF for local use. No source wording edited."
+        }
+      },
+      "inspector_classification": {
+        "category": "OTHER",
+        "status": "classified",
+        "reason": "Parsed provenance record; not treated as the document body",
+        "confidence": "limited",
+        "evidence": [
+          {
+            "format": "JSON provenance",
+            "fields": [
+              "created_at",
+              "document_id",
+              "extraction_note",
+              "mime_type",
+              "modified_at",
+              "source_tab_id",
+              "source_url",
+              "title"
+            ]
+          }
+        ],
+        "correctness_verified": false
+      },
+      "provenance": null,
+      "errors": [],
+      "human_review_reasons": [],
+      "collector_findings": {
+        "category": "AI",
+        "classification_reason": "Unique highest score (one point per matching rule)",
+        "classification_evidence": [
+          {
+            "category": "AI",
+            "matches": [
+              {
+                "pattern": "\\bcontext isolation\\b|\\bmodel assertions\\b|\\bsummariz(?:e|ation|ing)\\b",
+                "matched_text": "Context Isolation"
+              }
+            ]
+          }
+        ],
+        "classification_verification": "not_independently_verified",
+        "analysis_status": "analyzed",
+        "errors": []
+      },
+      "comparison": {
+        "outcome": "not_applicable_provenance",
+        "agreement_proves_correctness": false
+      },
+      "human_review_required": false
+    },
+    {
+      "relative_path": "pilot-04/context_isolation.txt",
+      "staged_path": "/tmp/signal-pilot-staging-2q7nesrq/2026-11-04_115836_338a6afe380c4a679d5020fb1a1c5628/files/pilot-04/context_isolation.txt",
+      "original_source_path": "/tmp/signal-pilot-inbox-2q7nesrq/pilot-04/context_isolation.txt",
+      "integrity": {
+        "status": "verified",
+        "expected_sha256": "348fcef6766096069d1bc92426ad88840239319bb444320942244af432e18059",
+        "actual_sha256": "348fcef6766096069d1bc92426ad88840239319bb444320942244af432e18059",
+        "size_bytes": 10975
+      },
+      "content": {
+        "status": "examined",
+        "format": "utf-8 text",
+        "characters": 9568,
+        "lines": 126,
+        "complete": true
+      },
+      "inspector_classification": {
+        "category": "AI",
+        "status": "classified",
+        "reason": "Paragraph support plus heading weight; unique 1.5x winner",
+        "confidence": "moderate",
+        "evidence": [
+          {
+            "category": "AI",
+            "supporting_paragraphs": 1,
+            "examples": [
+              {
+                "paragraph": 1,
+                "terms": [
+                  "llm",
+                  "models",
+                  "pretrained"
+                ],
+                "excerpt": "THE SIGNAL | CONTEXT ISOLATION & EVIDENCE INTEGRITY\nParallel architecture draft v0.1 \u2022 Exploratory, not authoritative \u2022 October 26, 2026\nCompanion discussion: The Signal | Architecture, Core Values & "
+              }
+            ],
+            "heading_terms": [],
+            "score": 1
+          }
+        ],
+        "correctness_verified": false
+      },
+      "provenance": {
+        "status": "examined",
+        "relative_path": "pilot-04/context_isolation.source.json",
+        "sha256": "954a0e7cfc913f3a53de53e7addfaacf1588ef6fd23cbf9f6480cdad75600598",
+        "metadata": {
+          "title": "The Signal | Context Isolation & Evidence Integrity \u2014 Architecture Draft v0.1",
+          "document_id": "1AJ9ctlr6xFgd-R0fbadw7Glbr-DduxmXUTYjdbtfBV0",
+          "source_url": "https://docs.google.com/document/d/1AJ9ctlr6xFgd-R0fbadw7Glbr-DduxmXUTYjdbtfBV0/edit?usp=drivesdk",
+          "mime_type": "application/vnd.google-apps.document",
+          "created_at": "2026-10-26T04:38:26.347Z",
+          "modified_at": "2026-10-26T05:06:58.951Z",
+          "source_tab_id": "t.0",
+          "extraction_note": "Read-only Google Drive text/plain export. UTF-8 BOM removed and CRLF normalized to LF for local use. No source wording edited."
+        },
+        "limitation": "Identity claims read from local bytes; remote authenticity not checked"
+      },
+      "errors": [],
+      "human_review_reasons": [],
+      "collector_findings": {
+        "category": "AI",
+        "classification_reason": "Unique highest score (one point per matching rule)",
+        "classification_evidence": [
+          {
+            "category": "AI",
+            "matches": [
+              {
+                "pattern": "\\bllm\\b|\\bollama\\b|\\blanguage models?\\b",
+                "matched_text": "LLM"
+              },
+              {
+                "pattern": "\\binference\\b|\\bembeddings?\\b|\\bpretrained\\b",
+                "matched_text": "pretrained"
+              },
+              {
+                "pattern": "\\bcontext isolation\\b|\\bmodel assertions\\b|\\bsummariz(?:e|ation|ing)\\b",
+                "matched_text": "CONTEXT ISOLATION"
+              }
+            ]
+          }
+        ],
+        "classification_verification": "not_independently_verified",
+        "analysis_status": "analyzed",
+        "errors": []
+      },
+      "comparison": {
+        "outcome": "agreement",
+        "agreement_proves_correctness": false
+      },
+      "human_review_required": false
+    },
+    {
+      "relative_path": "pilot-05/tinyboard_spec.source.json",
+      "staged_path": "/tmp/signal-pilot-staging-2q7nesrq/2026-11-04_115836_338a6afe380c4a679d5020fb1a1c5628/files/pilot-05/tinyboard_spec.source.json",
+      "original_source_path": "/tmp/signal-pilot-inbox-2q7nesrq/pilot-05/tinyboard_spec.source.json",
+      "integrity": {
+        "status": "verified",
+        "expected_sha256": "d3ecefbf26f96a85dab0e70caa9de010c13ae480912a625d2e07ae72d1ada252",
+        "actual_sha256": "d3ecefbf26f96a85dab0e70caa9de010c13ae480912a625d2e07ae72d1ada252",
+        "size_bytes": 590
+      },
+      "content": {
+        "status": "examined",
+        "format": "JSON",
+        "characters": 590,
+        "lines": 10,
+        "complete": true,
+        "root_type": "dict",
+        "top_level_keys": [
+          "created_at",
+          "document_id",
+          "extraction_note",
+          "mime_type",
+          "modified_at",
+          "source_tab_id",
+          "source_url",
+          "title"
+        ],
+        "provenance": {
+          "title": "Tinyboard deep spec sheet",
+          "document_id": "1wOkaSAjLu4Eqimj86-kYyx4ar5uh6C2uK9fZnEIIaJY",
+          "source_url": "https://docs.google.com/document/d/1wOkaSAjLu4Eqimj86-kYyx4ar5uh6C2uK9fZnEIIaJY/edit?usp=drivesdk",
+          "mime_type": "application/vnd.google-apps.document",
+          "created_at": "2026-10-25T19:33:11.220Z",
+          "modified_at": "2026-10-25T19:33:12.359Z",
+          "source_tab_id": "t.0",
+          "extraction_note": "Read-only Google Docs plain-text export. UTF-8 BOM removed and line endings normalized; source wording preserved. Historical source may differ from current machine state."
+        }
+      },
+      "inspector_classification": {
+        "category": "OTHER",
+        "status": "classified",
+        "reason": "Parsed provenance record; not treated as the document body",
+        "confidence": "limited",
+        "evidence": [
+          {
+            "format": "JSON provenance",
+            "fields": [
+              "created_at",
+              "document_id",
+              "extraction_note",
+              "mime_type",
+              "modified_at",
+              "source_tab_id",
+              "source_url",
+              "title"
+            ]
+          }
+        ],
+        "correctness_verified": false
+      },
+      "provenance": null,
+      "errors": [],
+      "human_review_reasons": [],
+      "collector_findings": {
+        "category": "OTHER",
+        "classification_reason": "No classification rule matched",
+        "classification_evidence": [],
+        "classification_verification": "not_independently_verified",
+        "analysis_status": "analyzed",
+        "errors": []
+      },
+      "comparison": {
+        "outcome": "not_applicable_provenance",
+        "agreement_proves_correctness": false
+      },
+      "human_review_required": false
+    },
+    {
+      "relative_path": "pilot-05/tinyboard_spec.txt",
+      "staged_path": "/tmp/signal-pilot-staging-2q7nesrq/2026-11-04_115836_338a6afe380c4a679d5020fb1a1c5628/files/pilot-05/tinyboard_spec.txt",
+      "original_source_path": "/tmp/signal-pilot-inbox-2q7nesrq/pilot-05/tinyboard_spec.txt",
+      "integrity": {
+        "status": "verified",
+        "expected_sha256": "21ffc3ad62a11d200898fdee911eb009dfad736088ab73499f65117f2829c3c2",
+        "actual_sha256": "21ffc3ad62a11d200898fdee911eb009dfad736088ab73499f65117f2829c3c2",
+        "size_bytes": 1805
+      },
+      "content": {
+        "status": "examined",
+        "format": "utf-8 text",
+        "characters": 1805,
+        "lines": 24,
+        "complete": true
+      },
+      "inspector_classification": {
+        "category": "NEEDS_REVIEW",
+        "status": "insufficient_evidence",
+        "reason": "Mixed topic support; no unique winner with 1.5x dominance",
+        "confidence": "limited",
+        "evidence": [
+          {
+            "category": "Linux",
+            "supporting_paragraphs": 1,
+            "examples": [
+              {
+                "paragraph": 1,
+                "terms": [
+                  "bazzite",
+                  "linux",
+                  "ostree"
+                ],
+                "excerpt": "Tinyboard Deep Spec Sheet (ROG Ally X System Profile)\nSystem Overview & Hardware Architecture\n* Device Form Factor: Handheld Gaming PC / Compact AI Server (\"Tiny Board\")\n* APU: AMD Ryzen Z1 Extreme (P"
+              }
+            ],
+            "heading_terms": [],
+            "score": 1
+          },
+          {
+            "category": "Hardware",
+            "supporting_paragraphs": 1,
+            "examples": [
+              {
+                "paragraph": 1,
+                "terms": [
+                  "bios",
+                  "cpu",
+                  "ram",
+                  "ryzen"
+                ],
+                "excerpt": "Tinyboard Deep Spec Sheet (ROG Ally X System Profile)\nSystem Overview & Hardware Architecture\n* Device Form Factor: Handheld Gaming PC / Compact AI Server (\"Tiny Board\")\n* APU: AMD Ryzen Z1 Extreme (P"
+              }
+            ],
+            "heading_terms": [],
+            "score": 1
+          },
+          {
+            "category": "AI",
+            "supporting_paragraphs": 1,
+            "examples": [
+              {
+                "paragraph": 1,
+                "terms": [
+                  "inference",
+                  "llm",
+                  "models"
+                ],
+                "excerpt": "Tinyboard Deep Spec Sheet (ROG Ally X System Profile)\nSystem Overview & Hardware Architecture\n* Device Form Factor: Handheld Gaming PC / Compact AI Server (\"Tiny Board\")\n* APU: AMD Ryzen Z1 Extreme (P"
+              }
+            ],
+            "heading_terms": [],
+            "score": 1
+          }
+        ],
+        "correctness_verified": false
+      },
+      "provenance": {
+        "status": "examined",
+        "relative_path": "pilot-05/tinyboard_spec.source.json",
+        "sha256": "d3ecefbf26f96a85dab0e70caa9de010c13ae480912a625d2e07ae72d1ada252",
+        "metadata": {
+          "title": "Tinyboard deep spec sheet",
+          "document_id": "1wOkaSAjLu4Eqimj86-kYyx4ar5uh6C2uK9fZnEIIaJY",
+          "source_url": "https://docs.google.com/document/d/1wOkaSAjLu4Eqimj86-kYyx4ar5uh6C2uK9fZnEIIaJY/edit?usp=drivesdk",
+          "mime_type": "application/vnd.google-apps.document",
+          "created_at": "2026-10-25T19:33:11.220Z",
+          "modified_at": "2026-10-25T19:33:12.359Z",
+          "source_tab_id": "t.0",
+          "extraction_note": "Read-only Google Docs plain-text export. UTF-8 BOM removed and line endings normalized; source wording preserved. Historical source may differ from current machine state."
+        },
+        "limitation": "Identity claims read from local bytes; remote authenticity not checked"
+      },
+      "errors": [],
+      "human_review_reasons": [
+        "Mixed topic support; no unique winner with 1.5x dominance",
+        "Comparison: insufficient_evidence"
+      ],
+      "collector_findings": {
+        "category": "NEEDS_REVIEW",
+        "classification_reason": "Equal highest rule scores: AI, Linux",
+        "classification_evidence": [
+          {
+            "category": "Linux",
+            "matches": [
+              {
+                "pattern": "\\blinux\\b|\\bbazzite\\b|\\bubuntu\\b|\\bfedora\\b",
+                "matched_text": "Bazzite"
+              },
+              {
+                "pattern": "\\bflatpak\\b|\\brpm-ostree\\b|\\bapt-get\\b",
+                "matched_text": "rpm-ostree"
+              }
+            ]
+          },
+          {
+            "category": "Hardware",
+            "matches": [
+              {
+                "pattern": "\\bapu\\b|\\blpddr\\w*\\b|\\bryzen\\b|\\bhardware architecture\\b",
+                "matched_text": "Hardware Architecture"
+              }
+            ]
+          },
+          {
+            "category": "AI",
+            "matches": [
+              {
+                "pattern": "\\bllm\\b|\\bollama\\b|\\blanguage models?\\b",
+                "matched_text": "LLM"
+              },
+              {
+                "pattern": "\\binference\\b|\\bembeddings?\\b|\\bpretrained\\b",
+                "matched_text": "inference"
+              }
+            ]
+          }
+        ],
+        "classification_verification": "not_independently_verified",
+        "analysis_status": "analyzed",
+        "errors": []
+      },
+      "comparison": {
+        "outcome": "insufficient_evidence",
+        "agreement_proves_correctness": false
+      },
+      "human_review_required": true
+    },
+    {
+      "relative_path": "pilot-06/dual_boot_time.source.json",
+      "staged_path": "/tmp/signal-pilot-staging-2q7nesrq/2026-11-04_115836_338a6afe380c4a679d5020fb1a1c5628/files/pilot-06/dual_boot_time.source.json",
+      "original_source_path": "/tmp/signal-pilot-inbox-2q7nesrq/pilot-06/dual_boot_time.source.json",
+      "integrity": {
+        "status": "verified",
+        "expected_sha256": "68b6dd5aca1216a6e0591f75aa3e577652a43cbd1ae6aa2ff99b94f59d3c050e",
+        "actual_sha256": "68b6dd5aca1216a6e0591f75aa3e577652a43cbd1ae6aa2ff99b94f59d3c050e",
+        "size_bytes": 540
+      },
+      "content": {
+        "status": "examined",
+        "format": "JSON",
+        "characters": 540,
+        "lines": 10,
+        "complete": true,
+        "root_type": "dict",
+        "top_level_keys": [
+          "created_at",
+          "document_id",
+          "extraction_note",
+          "mime_type",
+          "modified_at",
+          "source_tab_id",
+          "source_url",
+          "title"
+        ],
+        "provenance": {
+          "title": "UTC time Windows 11",
+          "document_id": "1-lB48rUVt2kdCr2BOj0j5h38JIcSXR-6VdpiVBzNELc",
+          "source_url": "https://docs.google.com/document/d/1-lB48rUVt2kdCr2BOj0j5h38JIcSXR-6VdpiVBzNELc/edit?usp=drivesdk",
+          "mime_type": "application/vnd.google-apps.document",
+          "created_at": "2026-10-02T03:47:31.175Z",
+          "modified_at": "2026-10-02T03:47:44.546Z",
+          "source_tab_id": "t.0",
+          "extraction_note": "Read-only Google Docs text/plain export; UTF-8 BOM removed if present, line endings normalized. Original Google Doc unchanged."
+        }
+      },
+      "inspector_classification": {
+        "category": "OTHER",
+        "status": "classified",
+        "reason": "Parsed provenance record; not treated as the document body",
+        "confidence": "limited",
+        "evidence": [
+          {
+            "format": "JSON provenance",
+            "fields": [
+              "created_at",
+              "document_id",
+              "extraction_note",
+              "mime_type",
+              "modified_at",
+              "source_tab_id",
+              "source_url",
+              "title"
+            ]
+          }
+        ],
+        "correctness_verified": false
+      },
+      "provenance": null,
+      "errors": [],
+      "human_review_reasons": [],
+      "collector_findings": {
+        "category": "OTHER",
+        "classification_reason": "No classification rule matched",
+        "classification_evidence": [],
+        "classification_verification": "not_independently_verified",
+        "analysis_status": "analyzed",
+        "errors": []
+      },
+      "comparison": {
+        "outcome": "not_applicable_provenance",
+        "agreement_proves_correctness": false
+      },
+      "human_review_required": false
+    },
+    {
+      "relative_path": "pilot-06/dual_boot_time.txt",
+      "staged_path": "/tmp/signal-pilot-staging-2q7nesrq/2026-11-04_115836_338a6afe380c4a679d5020fb1a1c5628/files/pilot-06/dual_boot_time.txt",
+      "original_source_path": "/tmp/signal-pilot-inbox-2q7nesrq/pilot-06/dual_boot_time.txt",
+      "integrity": {
+        "status": "verified",
+        "expected_sha256": "06096fb7bad7d03c4671254e6edc83a6a7fc84a45147ed22415e46f24a79d820",
+        "actual_sha256": "06096fb7bad7d03c4671254e6edc83a6a7fc84a45147ed22415e46f24a79d820",
+        "size_bytes": 1358
+      },
+      "content": {
+        "status": "examined",
+        "format": "utf-8 text",
+        "characters": 1358,
+        "lines": 19,
+        "complete": true
+      },
+      "inspector_classification": {
+        "category": "OTHER",
+        "status": "insufficient_evidence",
+        "reason": "No paragraph contains two distinct domain terms",
+        "confidence": "limited",
+        "evidence": [],
+        "correctness_verified": false
+      },
+      "provenance": {
+        "status": "examined",
+        "relative_path": "pilot-06/dual_boot_time.source.json",
+        "sha256": "68b6dd5aca1216a6e0591f75aa3e577652a43cbd1ae6aa2ff99b94f59d3c050e",
+        "metadata": {
+          "title": "UTC time Windows 11",
+          "document_id": "1-lB48rUVt2kdCr2BOj0j5h38JIcSXR-6VdpiVBzNELc",
+          "source_url": "https://docs.google.com/document/d/1-lB48rUVt2kdCr2BOj0j5h38JIcSXR-6VdpiVBzNELc/edit?usp=drivesdk",
+          "mime_type": "application/vnd.google-apps.document",
+          "created_at": "2026-10-02T03:47:31.175Z",
+          "modified_at": "2026-10-02T03:47:44.546Z",
+          "source_tab_id": "t.0",
+          "extraction_note": "Read-only Google Docs text/plain export; UTF-8 BOM removed if present, line endings normalized. Original Google Doc unchanged."
+        },
+        "limitation": "Identity claims read from local bytes; remote authenticity not checked"
+      },
+      "errors": [],
+      "human_review_reasons": [
+        "No paragraph contains two distinct domain terms",
+        "Comparison: insufficient_evidence"
+      ],
+      "collector_findings": {
+        "category": "Linux",
+        "classification_reason": "Unique highest score (one point per matching rule)",
+        "classification_evidence": [
+          {
+            "category": "Linux",
+            "matches": [
+              {
+                "pattern": "\\blinux\\b|\\bbazzite\\b|\\bubuntu\\b|\\bfedora\\b",
+                "matched_text": "Linux"
+              },
+              {
+                "pattern": "\\bsystemctl\\b|\\bkscreen-doctor\\b|\\bdual.boot\\b",
+                "matched_text": "Dual-Boot"
+              }
+            ]
+          }
+        ],
+        "classification_verification": "not_independently_verified",
+        "analysis_status": "analyzed",
+        "errors": []
+      },
+      "comparison": {
+        "outcome": "insufficient_evidence",
+        "agreement_proves_correctness": false
+      },
+      "human_review_required": true
+    },
+    {
+      "relative_path": "pilot-07/library_indexer.source.json",
+      "staged_path": "/tmp/signal-pilot-staging-2q7nesrq/2026-11-04_115836_338a6afe380c4a679d5020fb1a1c5628/files/pilot-07/library_indexer.source.json",
+      "original_source_path": "/tmp/signal-pilot-inbox-2q7nesrq/pilot-07/library_indexer.source.json",
+      "integrity": {
+        "status": "verified",
+        "expected_sha256": "438ddd51a058bd0639f956583def8208d98b5ccb0b78d59db6f03ab8f1f30a40",
+        "actual_sha256": "438ddd51a058bd0639f956583def8208d98b5ccb0b78d59db6f03ab8f1f30a40",
+        "size_bytes": 590
+      },
+      "content": {
+        "status": "examined",
+        "format": "JSON",
+        "characters": 588,
+        "lines": 10,
+        "complete": true,
+        "root_type": "dict",
+        "top_level_keys": [
+          "created_at",
+          "document_id",
+          "extraction_note",
+          "mime_type",
+          "modified_at",
+          "source_tab_id",
+          "source_url",
+          "title"
+        ],
+        "provenance": {
+          "title": "The Signal | Library Indexer \u2014 First Practical Mission v0.1",
+          "document_id": "1ZCyfA5ZPnjdra278vxhKV6skRjvhtkeA11C6yKwKbyY",
+          "source_url": "https://docs.google.com/document/d/1ZCyfA5ZPnjdra278vxhKV6skRjvhtkeA11C6yKwKbyY/edit?usp=drivesdk",
+          "mime_type": "application/vnd.google-apps.document",
+          "created_at": "2026-10-26T05:06:02.443Z",
+          "modified_at": "2026-10-26T05:06:56.108Z",
+          "source_tab_id": "t.0",
+          "extraction_note": "Read-only Google Docs text/plain export; UTF-8 BOM removed if present and line endings normalized to LF. Original document unmodified."
+        }
+      },
+      "inspector_classification": {
+        "category": "OTHER",
+        "status": "classified",
+        "reason": "Parsed provenance record; not treated as the document body",
+        "confidence": "limited",
+        "evidence": [
+          {
+            "format": "JSON provenance",
+            "fields": [
+              "created_at",
+              "document_id",
+              "extraction_note",
+              "mime_type",
+              "modified_at",
+              "source_tab_id",
+              "source_url",
+              "title"
+            ]
+          }
+        ],
+        "correctness_verified": false
+      },
+      "provenance": null,
+      "errors": [],
+      "human_review_reasons": [],
+      "collector_findings": {
+        "category": "OTHER",
+        "classification_reason": "No classification rule matched",
+        "classification_evidence": [],
+        "classification_verification": "not_independently_verified",
+        "analysis_status": "analyzed",
+        "errors": []
+      },
+      "comparison": {
+        "outcome": "not_applicable_provenance",
+        "agreement_proves_correctness": false
+      },
+      "human_review_required": false
+    },
+    {
+      "relative_path": "pilot-07/library_indexer.txt",
+      "staged_path": "/tmp/signal-pilot-staging-2q7nesrq/2026-11-04_115836_338a6afe380c4a679d5020fb1a1c5628/files/pilot-07/library_indexer.txt",
+      "original_source_path": "/tmp/signal-pilot-inbox-2q7nesrq/pilot-07/library_indexer.txt",
+      "integrity": {
+        "status": "verified",
+        "expected_sha256": "1332862cb526102e7be289ac0baf70b186bf056ea75c86927a0dd810771aeac8",
+        "actual_sha256": "1332862cb526102e7be289ac0baf70b186bf056ea75c86927a0dd810771aeac8",
+        "size_bytes": 4206
+      },
+      "content": {
+        "status": "examined",
+        "format": "utf-8 text",
+        "characters": 4164,
+        "lines": 60,
+        "complete": true
+      },
+      "inspector_classification": {
+        "category": "AI",
+        "status": "classified",
+        "reason": "Paragraph support plus heading weight; unique 1.5x winner",
+        "confidence": "moderate",
+        "evidence": [
+          {
+            "category": "AI",
+            "supporting_paragraphs": 1,
+            "examples": [
+              {
+                "paragraph": 6,
+                "terms": [
+                  "pretrained",
+                  "tokens"
+                ],
+                "excerpt": "DESIGN SAFEGUARDS\n\u2022 Source files remain unchanged during first phases.\n\u2022 The model receives only the selected document/chunk and explicit instructions; avoid unrelated conversation history.\n\u2022 A clean "
+              }
+            ],
+            "heading_terms": [],
+            "score": 1
+          }
+        ],
+        "correctness_verified": false
+      },
+      "provenance": {
+        "status": "examined",
+        "relative_path": "pilot-07/library_indexer.source.json",
+        "sha256": "438ddd51a058bd0639f956583def8208d98b5ccb0b78d59db6f03ab8f1f30a40",
+        "metadata": {
+          "title": "The Signal | Library Indexer \u2014 First Practical Mission v0.1",
+          "document_id": "1ZCyfA5ZPnjdra278vxhKV6skRjvhtkeA11C6yKwKbyY",
+          "source_url": "https://docs.google.com/document/d/1ZCyfA5ZPnjdra278vxhKV6skRjvhtkeA11C6yKwKbyY/edit?usp=drivesdk",
+          "mime_type": "application/vnd.google-apps.document",
+          "created_at": "2026-10-26T05:06:02.443Z",
+          "modified_at": "2026-10-26T05:06:56.108Z",
+          "source_tab_id": "t.0",
+          "extraction_note": "Read-only Google Docs text/plain export; UTF-8 BOM removed if present and line endings normalized to LF. Original document unmodified."
+        },
+        "limitation": "Identity claims read from local bytes; remote authenticity not checked"
+      },
+      "errors": [],
+      "human_review_reasons": [],
+      "collector_findings": {
+        "category": "AI",
+        "classification_reason": "Unique highest score (one point per matching rule)",
+        "classification_evidence": [
+          {
+            "category": "AI",
+            "matches": [
+              {
+                "pattern": "\\bllm\\b|\\bollama\\b|\\blanguage models?\\b",
+                "matched_text": "LLM"
+              },
+              {
+                "pattern": "\\binference\\b|\\bembeddings?\\b|\\bpretrained\\b",
+                "matched_text": "pretrained"
+              },
+              {
+                "pattern": "\\bcontext isolation\\b|\\bmodel assertions\\b|\\bsummariz(?:e|ation|ing)\\b",
+                "matched_text": "summarize"
+              }
+            ]
+          }
+        ],
+        "classification_verification": "not_independently_verified",
+        "analysis_status": "analyzed",
+        "errors": []
+      },
+      "comparison": {
+        "outcome": "agreement",
+        "agreement_proves_correctness": false
+      },
+      "human_review_required": false
+    },
+    {
+      "relative_path": "pilot-08/flatpak_hang_fix.source.json",
+      "staged_path": "/tmp/signal-pilot-staging-2q7nesrq/2026-11-04_115836_338a6afe380c4a679d5020fb1a1c5628/files/pilot-08/flatpak_hang_fix.source.json",
+      "original_source_path": "/tmp/signal-pilot-inbox-2q7nesrq/pilot-08/flatpak_hang_fix.source.json",
+      "integrity": {
+        "status": "verified",
+        "expected_sha256": "3a0f4f0a4c1e6cd5aa2a8c40902f6595b81087329b8b091e1c8a3613e2f297b1",
+        "actual_sha256": "3a0f4f0a4c1e6cd5aa2a8c40902f6595b81087329b8b091e1c8a3613e2f297b1",
+        "size_bytes": 498
+      },
+      "content": {
+        "status": "examined",
+        "format": "JSON",
+        "characters": 498,
+        "lines": 10,
+        "complete": true,
+        "root_type": "dict",
+        "top_level_keys": [
+          "created_at",
+          "document_id",
+          "extraction_note",
+          "mime_type",
+          "modified_at",
+          "source_tab_id",
+          "source_url",
+          "title"
+        ],
+        "provenance": {
+          "title": "Flatpak Hang Fix",
+          "document_id": "1XTXoKNnz57gHn6UDnyQSlTDSEM1QneV7mPkbBpMhKi0",
+          "source_url": "https://docs.google.com/document/d/1XTXoKNnz57gHn6UDnyQSlTDSEM1QneV7mPkbBpMhKi0/edit?usp=drivesdk",
+          "mime_type": "application/vnd.google-apps.document",
+          "created_at": "2026-09-26T18:09:07.798Z",
+          "modified_at": "2026-09-26T18:09:23.558Z",
+          "source_tab_id": "t.0",
+          "extraction_note": "Read-only text/plain export, BOM removed and line endings normalized. Source unchanged."
+        }
+      },
+      "inspector_classification": {
+        "category": "OTHER",
+        "status": "classified",
+        "reason": "Parsed provenance record; not treated as the document body",
+        "confidence": "limited",
+        "evidence": [
+          {
+            "format": "JSON provenance",
+            "fields": [
+              "created_at",
+              "document_id",
+              "extraction_note",
+              "mime_type",
+              "modified_at",
+              "source_tab_id",
+              "source_url",
+              "title"
+            ]
+          }
+        ],
+        "correctness_verified": false
+      },
+      "provenance": null,
+      "errors": [],
+      "human_review_reasons": [],
+      "collector_findings": {
+        "category": "Linux",
+        "classification_reason": "Unique highest score (one point per matching rule)",
+        "classification_evidence": [
+          {
+            "category": "Linux",
+            "matches": [
+              {
+                "pattern": "\\bflatpak\\b|\\brpm-ostree\\b|\\bapt-get\\b",
+                "matched_text": "Flatpak"
+              }
+            ]
+          }
+        ],
+        "classification_verification": "not_independently_verified",
+        "analysis_status": "analyzed",
+        "errors": []
+      },
+      "comparison": {
+        "outcome": "not_applicable_provenance",
+        "agreement_proves_correctness": false
+      },
+      "human_review_required": false
+    },
+    {
+      "relative_path": "pilot-08/flatpak_hang_fix.txt",
+      "staged_path": "/tmp/signal-pilot-staging-2q7nesrq/2026-11-04_115836_338a6afe380c4a679d5020fb1a1c5628/files/pilot-08/flatpak_hang_fix.txt",
+      "original_source_path": "/tmp/signal-pilot-inbox-2q7nesrq/pilot-08/flatpak_hang_fix.txt",
+      "integrity": {
+        "status": "verified",
+        "expected_sha256": "b4b722159ca692865d9a5e0941ffebcaf5af3fddad9052394bd6f4ffde2bbf33",
+        "actual_sha256": "b4b722159ca692865d9a5e0941ffebcaf5af3fddad9052394bd6f4ffde2bbf33",
+        "size_bytes": 893
+      },
+      "content": {
+        "status": "examined",
+        "format": "utf-8 text",
+        "characters": 889,
+        "lines": 21,
+        "complete": true
+      },
+      "inspector_classification": {
+        "category": "Linux",
+        "status": "classified",
+        "reason": "Paragraph support plus heading weight; unique 1.5x winner",
+        "confidence": "moderate",
+        "evidence": [
+          {
+            "category": "Linux",
+            "supporting_paragraphs": 2,
+            "examples": [
+              {
+                "paragraph": 1,
+                "terms": [
+                  "bazzite",
+                  "flatpak"
+                ],
+                "excerpt": "Bazzite Flatpak Update Hang Fix\nWhen ujust update or software centers (like Discover or Bazaar) hang at the end of an update process, the background service that finalizes Flatpak installations (flatp"
+              },
+              {
+                "paragraph": 3,
+                "terms": [
+                  "flatpak",
+                  "ostree"
+                ],
+                "excerpt": "1. Restart the Flatpak Daemon:\nsudo systemctl restart flatpak-system-helper.service\n2. Repair the Local State (This may take a minute if partial downloads are corrupted):\nflatpak repair\n3. Remove Orph"
+              }
+            ],
+            "heading_terms": [
+              "bazzite",
+              "flatpak"
+            ],
+            "score": 4
+          }
+        ],
+        "correctness_verified": false
+      },
+      "provenance": {
+        "status": "examined",
+        "relative_path": "pilot-08/flatpak_hang_fix.source.json",
+        "sha256": "3a0f4f0a4c1e6cd5aa2a8c40902f6595b81087329b8b091e1c8a3613e2f297b1",
+        "metadata": {
+          "title": "Flatpak Hang Fix",
+          "document_id": "1XTXoKNnz57gHn6UDnyQSlTDSEM1QneV7mPkbBpMhKi0",
+          "source_url": "https://docs.google.com/document/d/1XTXoKNnz57gHn6UDnyQSlTDSEM1QneV7mPkbBpMhKi0/edit?usp=drivesdk",
+          "mime_type": "application/vnd.google-apps.document",
+          "created_at": "2026-09-26T18:09:07.798Z",
+          "modified_at": "2026-09-26T18:09:23.558Z",
+          "source_tab_id": "t.0",
+          "extraction_note": "Read-only text/plain export, BOM removed and line endings normalized. Source unchanged."
+        },
+        "limitation": "Identity claims read from local bytes; remote authenticity not checked"
+      },
+      "errors": [],
+      "human_review_reasons": [],
+      "collector_findings": {
+        "category": "Linux",
+        "classification_reason": "Unique highest score (one point per matching rule)",
+        "classification_evidence": [
+          {
+            "category": "Linux",
+            "matches": [
+              {
+                "pattern": "\\blinux\\b|\\bbazzite\\b|\\bubuntu\\b|\\bfedora\\b",
+                "matched_text": "Bazzite"
+              },
+              {
+                "pattern": "\\bflatpak\\b|\\brpm-ostree\\b|\\bapt-get\\b",
+                "matched_text": "Flatpak"
+              },
+              {
+                "pattern": "\\bsystemctl\\b|\\bkscreen-doctor\\b|\\bdual.boot\\b",
+                "matched_text": "systemctl"
+              }
+            ]
+          },
+          {
+            "category": "Commands & Prompts",
+            "matches": [
+              {
+                "pattern": "^#!.*(?:bash|/sh)\\b|^\\s*(?:sudo|git|python3?|bash|printf|nano)\\s",
+                "matched_text": "sudo "
+              }
+            ]
+          }
+        ],
+        "classification_verification": "not_independently_verified",
+        "analysis_status": "analyzed",
+        "errors": []
+      },
+      "comparison": {
+        "outcome": "agreement",
+        "agreement_proves_correctness": false
+      },
+      "human_review_required": false
+    },
+    {
+      "relative_path": "pilot-09/kscreen.source.json",
+      "staged_path": "/tmp/signal-pilot-staging-2q7nesrq/2026-11-04_115836_338a6afe380c4a679d5020fb1a1c5628/files/pilot-09/kscreen.source.json",
+      "original_source_path": "/tmp/signal-pilot-inbox-2q7nesrq/pilot-09/kscreen.source.json",
+      "integrity": {
+        "status": "verified",
+        "expected_sha256": "36517196505d0af34ee3c06fb6cd31d34999069ae6f7250876332d9a2cbaca10",
+        "actual_sha256": "36517196505d0af34ee3c06fb6cd31d34999069ae6f7250876332d9a2cbaca10",
+        "size_bytes": 498
+      },
+      "content": {
+        "status": "examined",
+        "format": "JSON",
+        "characters": 498,
+        "lines": 10,
+        "complete": true,
+        "root_type": "dict",
+        "top_level_keys": [
+          "created_at",
+          "document_id",
+          "extraction_note",
+          "mime_type",
+          "modified_at",
+          "source_tab_id",
+          "source_url",
+          "title"
+        ],
+        "provenance": {
+          "title": "Kscreen",
+          "document_id": "1WAxuaYLostxzb6RmF9XKhoCE22y51-3pPA2mjvYkyK0",
+          "source_url": "https://docs.google.com/document/d/1WAxuaYLostxzb6RmF9XKhoCE22y51-3pPA2mjvYkyK0/edit?usp=drivesdk",
+          "mime_type": "application/vnd.google-apps.document",
+          "created_at": "2026-09-26T23:21:36.318Z",
+          "modified_at": "2026-09-26T23:29:21.905Z",
+          "source_tab_id": "t.0",
+          "extraction_note": "Google Docs read-only plain-text export, UTF-8 BOM removed if present and CRLF normalized to LF."
+        }
+      },
+      "inspector_classification": {
+        "category": "OTHER",
+        "status": "classified",
+        "reason": "Parsed provenance record; not treated as the document body",
+        "confidence": "limited",
+        "evidence": [
+          {
+            "format": "JSON provenance",
+            "fields": [
+              "created_at",
+              "document_id",
+              "extraction_note",
+              "mime_type",
+              "modified_at",
+              "source_tab_id",
+              "source_url",
+              "title"
+            ]
+          }
+        ],
+        "correctness_verified": false
+      },
+      "provenance": null,
+      "errors": [],
+      "human_review_reasons": [],
+      "collector_findings": {
+        "category": "OTHER",
+        "classification_reason": "No classification rule matched",
+        "classification_evidence": [],
+        "classification_verification": "not_independently_verified",
+        "analysis_status": "analyzed",
+        "errors": []
+      },
+      "comparison": {
+        "outcome": "not_applicable_provenance",
+        "agreement_proves_correctness": false
+      },
+      "human_review_required": false
+    },
+    {
+      "relative_path": "pilot-09/kscreen.txt",
+      "staged_path": "/tmp/signal-pilot-staging-2q7nesrq/2026-11-04_115836_338a6afe380c4a679d5020fb1a1c5628/files/pilot-09/kscreen.txt",
+      "original_source_path": "/tmp/signal-pilot-inbox-2q7nesrq/pilot-09/kscreen.txt",
+      "integrity": {
+        "status": "verified",
+        "expected_sha256": "f7f131bfc539adf51aea1e136ed7afac2d07272922ca5041f2fdd31d68335522",
+        "actual_sha256": "f7f131bfc539adf51aea1e136ed7afac2d07272922ca5041f2fdd31d68335522",
+        "size_bytes": 287
+      },
+      "content": {
+        "status": "examined",
+        "format": "utf-8 text",
+        "characters": 287,
+        "lines": 4,
+        "complete": true
+      },
+      "inspector_classification": {
+        "category": "Commands & Prompts",
+        "status": "classified",
+        "reason": "Command-line density >= 60% with at least two lines, or two prompt sections",
+        "confidence": "moderate",
+        "evidence": [
+          {
+            "command_lines": [
+              {
+                "line": 1,
+                "text": "kscreen-doctor output.DP-2.disable output.DP-2.enable output.DP-2.mode.5 output.DP-2.position.1920,0 output.eDP-1.position.0,0"
+              },
+              {
+                "line": 4,
+                "text": "kscreen-doctor output.DP-2.disable output.DP-2.enable output.DP-2.mode.5 output.DP-2.position.1920,0 output.DP-2.replicationsource.0 output.eDP-1.position.0,0"
+              }
+            ],
+            "command_lines_total": 2,
+            "nonempty_lines": 2,
+            "prompt_sections": []
+          }
+        ],
+        "correctness_verified": false
+      },
+      "provenance": {
+        "status": "examined",
+        "relative_path": "pilot-09/kscreen.source.json",
+        "sha256": "36517196505d0af34ee3c06fb6cd31d34999069ae6f7250876332d9a2cbaca10",
+        "metadata": {
+          "title": "Kscreen",
+          "document_id": "1WAxuaYLostxzb6RmF9XKhoCE22y51-3pPA2mjvYkyK0",
+          "source_url": "https://docs.google.com/document/d/1WAxuaYLostxzb6RmF9XKhoCE22y51-3pPA2mjvYkyK0/edit?usp=drivesdk",
+          "mime_type": "application/vnd.google-apps.document",
+          "created_at": "2026-09-26T23:21:36.318Z",
+          "modified_at": "2026-09-26T23:29:21.905Z",
+          "source_tab_id": "t.0",
+          "extraction_note": "Google Docs read-only plain-text export, UTF-8 BOM removed if present and CRLF normalized to LF."
+        },
+        "limitation": "Identity claims read from local bytes; remote authenticity not checked"
+      },
+      "errors": [],
+      "human_review_reasons": [
+        "Comparison: disagreement"
+      ],
+      "collector_findings": {
+        "category": "Linux",
+        "classification_reason": "Unique highest score (one point per matching rule)",
+        "classification_evidence": [
+          {
+            "category": "Linux",
+            "matches": [
+              {
+                "pattern": "\\bsystemctl\\b|\\bkscreen-doctor\\b|\\bdual.boot\\b",
+                "matched_text": "kscreen-doctor"
+              }
+            ]
+          }
+        ],
+        "classification_verification": "not_independently_verified",
+        "analysis_status": "analyzed",
+        "errors": []
+      },
+      "comparison": {
+        "outcome": "disagreement",
+        "agreement_proves_correctness": false
+      },
+      "human_review_required": true
+    },
+    {
+      "relative_path": "pilot-10R/reaper_mobile_station.source.json",
+      "staged_path": "/tmp/signal-pilot-staging-2q7nesrq/2026-11-04_115836_338a6afe380c4a679d5020fb1a1c5628/files/pilot-10R/reaper_mobile_station.source.json",
+      "original_source_path": "/tmp/signal-pilot-inbox-2q7nesrq/pilot-10R/reaper_mobile_station.source.json",
+      "integrity": {
+        "status": "verified",
+        "expected_sha256": "b7b4337503c1a30982012fecc34f877cfb30f52738f025b8b68aae29c0496b7a",
+        "actual_sha256": "b7b4337503c1a30982012fecc34f877cfb30f52738f025b8b68aae29c0496b7a",
+        "size_bytes": 589
+      },
+      "content": {
+        "status": "examined",
+        "format": "JSON",
+        "characters": 589,
+        "lines": 10,
+        "complete": true,
+        "root_type": "dict",
+        "top_level_keys": [
+          "created_at",
+          "document_id",
+          "extraction_note",
+          "mime_type",
+          "modified_at",
+          "source_tab_id",
+          "source_url",
+          "title"
+        ],
+        "provenance": {
+          "title": "Bazzite ROG MOBILE RECORDING STATION mk. Ii (Reaper)\n",
+          "document_id": "1HNJ5OCoa-46-Snqlayr_V27Dl9iekwIuWcfDarqSdC8",
+          "source_url": "https://docs.google.com/document/d/1HNJ5OCoa-46-Snqlayr_V27Dl9iekwIuWcfDarqSdC8/edit?usp=drivesdk",
+          "created_at": "2026-07-18T18:55:43.774Z",
+          "modified_at": "2026-08-08T17:28:05.863Z",
+          "mime_type": "application/vnd.google-apps.document",
+          "source_tab_id": "t.0",
+          "extraction_note": "Read-only Google Docs text/plain export, BOM stripped and line endings normalized. Exact original title retained including trailing newline."
+        }
+      },
+      "inspector_classification": {
+        "category": "OTHER",
+        "status": "classified",
+        "reason": "Parsed provenance record; not treated as the document body",
+        "confidence": "limited",
+        "evidence": [
+          {
+            "format": "JSON provenance",
+            "fields": [
+              "created_at",
+              "document_id",
+              "extraction_note",
+              "mime_type",
+              "modified_at",
+              "source_tab_id",
+              "source_url",
+              "title"
+            ]
+          }
+        ],
+        "correctness_verified": false
+      },
+      "provenance": null,
+      "errors": [],
+      "human_review_reasons": [],
+      "collector_findings": {
+        "category": "Audio",
+        "classification_reason": "Unique highest score (one point per matching rule)",
+        "classification_evidence": [
+          {
+            "category": "Linux",
+            "matches": [
+              {
+                "pattern": "\\blinux\\b|\\bbazzite\\b|\\bubuntu\\b|\\bfedora\\b",
+                "matched_text": "Bazzite"
+              }
+            ]
+          },
+          {
+            "category": "Audio",
+            "matches": [
+              {
+                "pattern": "\\baudio\\b|\\brecording\\b",
+                "matched_text": "RECORDING"
+              },
+              {
+                "pattern": "\\breaper\\b|\\bpipewire\\b|\\bjack\\b",
+                "matched_text": "Reaper"
+              }
+            ]
+          }
+        ],
+        "classification_verification": "not_independently_verified",
+        "analysis_status": "analyzed",
+        "errors": []
+      },
+      "comparison": {
+        "outcome": "not_applicable_provenance",
+        "agreement_proves_correctness": false
+      },
+      "human_review_required": false
+    },
+    {
+      "relative_path": "pilot-10R/reaper_mobile_station.txt",
+      "staged_path": "/tmp/signal-pilot-staging-2q7nesrq/2026-11-04_115836_338a6afe380c4a679d5020fb1a1c5628/files/pilot-10R/reaper_mobile_station.txt",
+      "original_source_path": "/tmp/signal-pilot-inbox-2q7nesrq/pilot-10R/reaper_mobile_station.txt",
+      "integrity": {
+        "status": "verified",
+        "expected_sha256": "698ca7788dd3ee343e125bfafb4325342c04f43bf9834ec038c2a48417654a09",
+        "actual_sha256": "698ca7788dd3ee343e125bfafb4325342c04f43bf9834ec038c2a48417654a09",
+        "size_bytes": 3320
+      },
+      "content": {
+        "status": "examined",
+        "format": "utf-8 text",
+        "characters": 3320,
+        "lines": 140,
+        "complete": true
+      },
+      "inspector_classification": {
+        "category": "Audio",
+        "status": "classified",
+        "reason": "Paragraph support plus heading weight; unique 1.5x winner",
+        "confidence": "moderate",
+        "evidence": [
+          {
+            "category": "Audio",
+            "supporting_paragraphs": 5,
+            "examples": [
+              {
+                "paragraph": 1,
+                "terms": [
+                  "audio",
+                  "reaper",
+                  "recording"
+                ],
+                "excerpt": "I'm# Bazzite ROG MOBILE RECORDING STATION mk. Ii (Reaper)\n**Date:** 2026-07-18 13:41 EDT\n**TAG:** Tiny Board\n### 1. One-Time System Privileges\nAdd user to the audio group:\nsudo usermod -aG audio $USER"
+              },
+              {
+                "paragraph": 2,
+                "terms": [
+                  "jack",
+                  "latency",
+                  "pipewire"
+                ],
+                "excerpt": "```\n*Log out and back in (or reboot) after running these commands.*\n### 2. PipeWire Low-Latency Configuration\nCreate the config directories:\nmkdir -p ~/.config/pipewire/pipewire.conf.d\nmkdir -p ~/.con"
+              },
+              {
+                "paragraph": 3,
+                "terms": [
+                  "jack",
+                  "latency",
+                  "pipewire",
+                  "reaper"
+                ],
+                "excerpt": "```\nApply the Reaper-specific JACK rule:\n```bash\ncat > ~/.config/pipewire/jack.conf.d/10-reaper.conf << 'EOF'\njack.rules = [\n    {\n        matches = [\n            { client.name = \"REAPER\" }\n          "
+              },
+              {
+                "paragraph": 4,
+                "terms": [
+                  "jack",
+                  "pipewire",
+                  "reaper"
+                ],
+                "excerpt": "```\nRestart PipeWire to apply changes:\nsystemctl --user restart pipewire pipewire-pulse wireplumber\n### 3. Install Helper Tools (Flatpak)\nflatpak install flathub org.pulseaudio.pavucontrol\nflatpak ins"
+              },
+              {
+                "paragraph": 5,
+                "terms": [
+                  "audio",
+                  "guitar",
+                  "jack",
+                  "latency",
+                  "pipewire",
+                  "reaper"
+                ],
+                "excerpt": "```\nMake the script executable:\nchmod +x ~/bin/reaper-pw\n### 5. Hardware Connection (iRig Pro Duo)\n * Connect the interface directly to a USB-C port (no hubs).\n * Plug the guitar into either 1/4\" inst"
+              }
+            ],
+            "heading_terms": [
+              "reaper",
+              "recording"
+            ],
+            "score": 7
+          }
+        ],
+        "correctness_verified": false
+      },
+      "provenance": {
+        "status": "examined",
+        "relative_path": "pilot-10R/reaper_mobile_station.source.json",
+        "sha256": "b7b4337503c1a30982012fecc34f877cfb30f52738f025b8b68aae29c0496b7a",
+        "metadata": {
+          "title": "Bazzite ROG MOBILE RECORDING STATION mk. Ii (Reaper)\n",
+          "document_id": "1HNJ5OCoa-46-Snqlayr_V27Dl9iekwIuWcfDarqSdC8",
+          "source_url": "https://docs.google.com/document/d/1HNJ5OCoa-46-Snqlayr_V27Dl9iekwIuWcfDarqSdC8/edit?usp=drivesdk",
+          "created_at": "2026-07-18T18:55:43.774Z",
+          "modified_at": "2026-08-08T17:28:05.863Z",
+          "mime_type": "application/vnd.google-apps.document",
+          "source_tab_id": "t.0",
+          "extraction_note": "Read-only Google Docs text/plain export, BOM stripped and line endings normalized. Exact original title retained including trailing newline."
+        },
+        "limitation": "Identity claims read from local bytes; remote authenticity not checked"
+      },
+      "errors": [],
+      "human_review_reasons": [
+        "Comparison: disagreement"
+      ],
+      "collector_findings": {
+        "category": "NEEDS_REVIEW",
+        "classification_reason": "Equal highest rule scores: Audio, Linux",
+        "classification_evidence": [
+          {
+            "category": "Linux",
+            "matches": [
+              {
+                "pattern": "\\blinux\\b|\\bbazzite\\b|\\bubuntu\\b|\\bfedora\\b",
+                "matched_text": "Bazzite"
+              },
+              {
+                "pattern": "\\bflatpak\\b|\\brpm-ostree\\b|\\bapt-get\\b",
+                "matched_text": "Flatpak"
+              },
+              {
+                "pattern": "\\bsystemctl\\b|\\bkscreen-doctor\\b|\\bdual.boot\\b",
+                "matched_text": "systemctl"
+              }
+            ]
+          },
+          {
+            "category": "Audio",
+            "matches": [
+              {
+                "pattern": "\\baudio\\b|\\brecording\\b",
+                "matched_text": "RECORDING"
+              },
+              {
+                "pattern": "\\breaper\\b|\\bpipewire\\b|\\bjack\\b",
+                "matched_text": "Reaper"
+              },
+              {
+                "pattern": "\\blatency\\b|\\bguitar\\b|\\birig\\b",
+                "matched_text": "Latency"
+              }
+            ]
+          },
+          {
+            "category": "Commands & Prompts",
+            "matches": [
+              {
+                "pattern": "^#!.*(?:bash|/sh)\\b|^\\s*(?:sudo|git|python3?|bash|printf|nano)\\s",
+                "matched_text": "sudo "
+              }
+            ]
+          }
+        ],
+        "classification_verification": "not_independently_verified",
+        "analysis_status": "analyzed",
+        "errors": []
+      },
+      "comparison": {
+        "outcome": "disagreement",
+        "agreement_proves_correctness": false
+      },
+      "human_review_required": true
+    }
+  ],
+  "errors": [],
+  "exact_duplicates": [],
+  "possible_overlaps": [],
+  "relationships": [
+    {
+      "kind": "provenance_for",
+      "files": [
+        "pilot-01/katana_bash.txt",
+        "pilot-01/katana_bash.source.json"
+      ],
+      "evidence": "Matching stem and independently checked provenance JSON"
+    },
+    {
+      "kind": "provenance_for",
+      "files": [
+        "pilot-02/bazzite_flashing.txt",
+        "pilot-02/bazzite_flashing.source.json"
+      ],
+      "evidence": "Matching stem and independently checked provenance JSON"
+    },
+    {
+      "kind": "provenance_for",
+      "files": [
+        "pilot-03/mx_keys_mini.txt",
+        "pilot-03/mx_keys_mini.source.json"
+      ],
+      "evidence": "Matching stem and independently checked provenance JSON"
+    },
+    {
+      "kind": "provenance_for",
+      "files": [
+        "pilot-04/context_isolation.txt",
+        "pilot-04/context_isolation.source.json"
+      ],
+      "evidence": "Matching stem and independently checked provenance JSON"
+    },
+    {
+      "kind": "provenance_for",
+      "files": [
+        "pilot-05/tinyboard_spec.txt",
+        "pilot-05/tinyboard_spec.source.json"
+      ],
+      "evidence": "Matching stem and independently checked provenance JSON"
+    },
+    {
+      "kind": "provenance_for",
+      "files": [
+        "pilot-06/dual_boot_time.txt",
+        "pilot-06/dual_boot_time.source.json"
+      ],
+      "evidence": "Matching stem and independently checked provenance JSON"
+    },
+    {
+      "kind": "provenance_for",
+      "files": [
+        "pilot-07/library_indexer.txt",
+        "pilot-07/library_indexer.source.json"
+      ],
+      "evidence": "Matching stem and independently checked provenance JSON"
+    },
+    {
+      "kind": "provenance_for",
+      "files": [
+        "pilot-08/flatpak_hang_fix.txt",
+        "pilot-08/flatpak_hang_fix.source.json"
+      ],
+      "evidence": "Matching stem and independently checked provenance JSON"
+    },
+    {
+      "kind": "provenance_for",
+      "files": [
+        "pilot-09/kscreen.txt",
+        "pilot-09/kscreen.source.json"
+      ],
+      "evidence": "Matching stem and independently checked provenance JSON"
+    },
+    {
+      "kind": "provenance_for",
+      "files": [
+        "pilot-10R/reaper_mobile_station.txt",
+        "pilot-10R/reaper_mobile_station.source.json"
+      ],
+      "evidence": "Matching stem and independently checked provenance JSON"
+    }
+  ],
+  "finished_at": "2026-11-05T21:17:34.574794+00:00",
+  "deferred_operations": [],
+  "summary": {
+    "files": 20,
+    "integrity_verified": 20,
+    "content_examined": 20,
+    "analysis_deferred": 0,
+    "human_review_required": 6,
+    "errors": 0
+  },
+  "status": "completed_with_review"
+}

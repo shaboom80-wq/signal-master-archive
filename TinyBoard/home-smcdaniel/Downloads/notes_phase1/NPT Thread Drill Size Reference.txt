@@ -1,0 +1,40 @@
+﻿NPT Thread Drill Size Reference
+This document provides the standard NPT (National Pipe Taper) thread drill dimensions based on the provided technical reference data.
+Pipe Tap Size
+	Drill Size (Without Reamer)
+	Drill Size (With Reamer)
+ 
+	1/16-27
+	0.2420
+	0.2344
+	1/8-27
+	0.3320
+	0.3281
+	1/4-18
+	0.4375
+	0.4219
+	3/8-18
+	0.5625
+	0.5625
+	1/2-14
+	0.7031
+	0.6875
+	3/4-14
+	0.9063
+	0.8906
+	1-11 1/2
+	1.1406
+	1.1250
+	1 1/4-11 1/2
+	1.4844
+	1.4688
+	1 1/2-11 1/2
+	1.7188
+	1.7031
+	2-11 1/2
+	2.1875
+	2.1719
+	
+
+Reference Material
+Below is the source material for the table above:

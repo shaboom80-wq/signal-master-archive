@@ -1,0 +1,13 @@
+Original title: Logitech MX Keys Mini Hard Reset Procedure
+
+Central subject: The document provides a detailed procedure for performing a hard reset on the Logitech MX Keys Mini keyboard, which clears all paired Easy-Switch channels and restores the keyboard to its out-of-the-box factory state.
+
+Summary: The document outlines two methods for resetting the Logitech MX Keys Mini keyboard. Method 1 involves a hardware key sequence to perform a full factory reset, while Method 2 allows for resetting customizations via Logi Options+ without clearing Bluetooth pairings. The document also provides instructions for re-pairing the keyboard after a reset and pairing additional channels.
+
+Supporting evidence:
+1. The hardware reset method requires unpairing from host devices, performing a power cycle, entering a specific key sequence, verifying indicator lights, and restarting the keyboard.
+2. The Logi Options+ method involves opening the application, selecting the keyboard, clicking More Settings, and choosing to restore factory settings.
+3. The re-pairing process is described for both Bluetooth and Logi Bolt USB receiver methods, as well as instructions for pairing additional channels.
+
+Uncertainty, omissions, or limitations:
+The document does not specify the time required for the reset process or provide troubleshooting steps for potential issues that may arise during the reset procedure. Additionally, it does not mention any potential data loss that may occur during the reset.

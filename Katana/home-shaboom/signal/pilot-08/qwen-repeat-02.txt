@@ -1,0 +1,16 @@
+1. **Document Title:** Flatpak Hang Fix
+
+2. **Central Subject:** The document provides a set of troubleshooting steps to resolve hangs during the Flatpak update process in the Bazzite system, identifying issues with both the Flatpak daemon and OSTree service.
+
+3. **Summary:** The document outlines a series of commands to address hang issues during Flatpak updates. It suggests restarting the Flatpak daemon, repairing local state, removing orphaned dependencies, and running the update again. Additionally, it advises restarting the OSTree daemon if the issue occurs during the core OS image pull.
+
+4. **Supporting Evidence:**
+   - Restarting the Flatpak daemon (`sudo systemctl restart flatpak-system-helper.service`) to resolve locking issues.
+   - Repairing local state (`flatpak repair`) to address corrupted partial downloads.
+   - Removing orphaned dependencies (`flatpak uninstall --unused`) to clean up unused files.
+   - Restarting the OSTree daemon (`sudo systemctl restart rpm-ostreed`) if the OS-image portion stalls.
+
+5. **Uncertainty, Omissions, or Limitations:**
+   - The document assumes the user has the necessary permissions to execute the commands, which may not be the case for all users.
+   - It does not provide information on how to diagnose the issue before applying the fixes, which could lead to unnecessary troubleshooting steps.
+   - The document does not cover potential long-term effects of these commands on system stability or performance.

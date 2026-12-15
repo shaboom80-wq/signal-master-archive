@@ -1,0 +1,9 @@
+Report for notes in directory: /home/shaboom/signal/pilot-01
+
+Total files: 1
+
+Details of each file:
+File: katana_bash.txt
+  - Lines: 2
+  - Words: 12
+  - Title Guess: No Title

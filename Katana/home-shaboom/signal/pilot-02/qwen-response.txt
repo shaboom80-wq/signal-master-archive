@@ -1,0 +1,17 @@
+1. **Concise, Descriptive Title:**
+   "Flashing Bazzite on MSI Katana via USB Installation Media"
+
+2. **Central Subject in One Sentence:**
+   The document describes the process of creating a bootable USB drive for installing Bazzite operating system on an MSI Katana laptop.
+
+3. **Summary in 2-4 Sentences:**
+   The document outlines the steps taken to prepare a USB flash drive for installing Bazzite on an MSI Katana laptop. It includes identifying and preparing the USB drive, selecting the appropriate Bazzite ISO image, and using the `dd` command to flash the image onto the drive.
+
+4. **Specific Pieces of Supporting Evidence:**
+   - The USB drive was identified as `/dev/sdc` and unmounted to release the system lock.
+   - The official Bazzite ISO for an MSI Katana laptop was located at `/var/home/smcdaniel/Downloads/bazzite-nvidia-open-stable-live-amd64.iso`.
+   - The `dd` command was used to deploy the Bazzite image directly to the block device `/dev/sdc` with a block size of 4M.
+
+5. **Meaningful Uncertainty or Missing Information:**
+   - The document does not provide information on the outcome of the flashing process or any potential errors encountered during the installation.
+   - It is unclear if additional steps were taken after the flashing process to boot from the USB drive and complete the installation.

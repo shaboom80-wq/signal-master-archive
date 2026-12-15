@@ -1,0 +1,24 @@
+Tinyboard Deep Spec Sheet (ROG Ally X System Profile)
+System Overview & Hardware Architecture
+* Device Form Factor: Handheld Gaming PC / Compact AI Server ("Tiny Board")
+* APU: AMD Ryzen Z1 Extreme (Phoenix1 architecture, Zen 4 CPU cores + RDNA 3 graphics)
+* PCI ID / Graphics Controller: 1002:15bf (Advanced Micro Devices, Inc. [AMD/ATI] Phoenix1, rev 04)
+* Kernel Driver: amdgpu
+* Render Node / DRI Paths: /dev/dri/renderD128, /dev/dri/card1
+Memory Allocation & Bandwidth Profile
+* Total Physical LPDDR5X Memory: 24 GB running at 7500 MT/s (~120 GB/s memory bandwidth)
+* BIOS UMA VRAM Allocation: Configured at 8 GB dedicated VRAM buffer
+* Active Memory Status (from runtime telemetry):
+   * mem_info_vram_total: 8,589,934,592 bytes (8 GB)
+   * mem_info_vram_used: ~1.3 GB (baseline desktop compositor / OS overhead)
+   * mem_info_gtt_total: ~8.2 GB (Graphics Translation Table pool for dynamic system RAM sharing)
+   * MemTotal: ~16.0 GB system RAM pool available to OS/containers
+   * MemAvailable: ~11.2 GB free system RAM for active workloads
+Operating System & Container Runtime Stack
+* Base OS: Bazzite (Immutable Linux / ublue-os/bazzite-deck:stable, Version 44.20261023)
+* Deployment State: ostree-image-signed deployment model (rpm-ostree idle)
+* Container / Execution Toolchain: Podman (/usr/bin/podman), Distrobox (/usr/bin/distrobox)
+* Compute Backends: Native Vulkan (vulkaninfo available) and ROCm drivers mapped directly to RDNA 3 iGPU render nodes.
+AI / LLM Operational Targets
+* Primary Workload: Local inference server for 12B to 14B dense models (qwen2.5-coder:14b, gemma3:12b) residing entirely within the fast unified memory pool.
+* Network Interface: Bound via local mDNS (bazzite.local:11434) and direct Wi-Fi IP routing to serve remote API requests from the Katana client laptop.

@@ -1,0 +1,33 @@
+﻿Phase_0_Server_Hygiene_Baseline
+Directory Path: /Project_Signal/Implementation_Baselines/
+Date: 2026-08-12
+Tags: [Project_Signal] [MSI_Katana_3050ti] [Inference_Stack] [Active_Baseline]
+
+
+Locked.
+The Updated Timeline with Capacity Buffer (Phases 0–6) is now the active baseline. No changes without explicit revision.
+
+
+Phase 0 — Server Hygiene
+Milestone (definition of done):
+* nvidia-smi reports 4 GB VRAM.
+* A 3B/4B quantized model answers a curl request via llama-server (or equivalent) with explicit layer control.
+* SSH key authentication, tmux, uv, git, and nano are installed and functional.
+
+
+First concrete actions (start here)
+1. Confirm current OS state on the MSI Katana and whether it is already headless or still has a desktop.
+2. Install or verify the NVIDIA driver so that nvidia-smi returns clean output showing the RTX 3050 Ti and 4 GB VRAM.
+3. Install the baseline tools: SSH server + key auth, tmux, uv, git, nano.
+4. Choose and install the inference server (llama-server or the equivalent you intend to use).
+5. Download one small 3B/4B quantized model and start the server with explicit layer offloading.
+6. Issue a successful curl request that returns a model response.
+Only after all six items above are verified does Phase 0 close.
+
+
+Blocking clarification required for accuracy
+Confirm the inference server you want used in Phase 0:
+* llama.cpp’s llama-server, or
+* Ollama, or
+* another specific binary.
+Reply with the choice (and current OS status if known). I will then give the exact commands for the next action.

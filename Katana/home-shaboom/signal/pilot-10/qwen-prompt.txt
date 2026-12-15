@@ -1,0 +1,94 @@
+THE SIGNAL | DOCUMENT COMPREHENSION TEST 09
+
+You are analyzing one source document.
+Original document title: MX Mini Reset
+
+TASK:
+1. Preserve the original document title exactly.
+2. Identify the document's central subject in one sentence.
+3. Summarize the document in 2-4 sentences.
+4. Identify up to three specific pieces of supporting evidence.
+5. State meaningful uncertainty, omissions, or limitations.
+
+RULES:
+- Use only the supplied document.
+- Distinguish facts from inferences.
+- Do not invent information or claim a procedure was successfully performed because instructions are present.
+- Do not execute, recommend, or revise the commands.
+- Do not propose software changes or additional features.
+- Return only the requested analysis.
+
+SOURCE DOCUMENT:
+MX KEYS MINI — FACTORY RESET AND RE-PAIRING
+
+
+WHEN TO USE THIS
+Use this when an Easy-Switch channel (1, 2 or 3) won't activate — you press the channel key and nothing blinks, or the keyboard connects and immediately shows as "Disconnected".
+
+
+WHY IT HAPPENS
+Each Easy-Switch slot stores one saved pairing. If you reinstall an operating system or connect a rebuilt machine, that computer looks like a brand new device to the keyboard, but the slot still holds the old pairing key. Both sides think they're paired and neither actually is.
+
+
+FACTORY RESET SEQUENCE
+Press these keys in order. The O is the letter O, not a zero.
+
+
+1. Esc
+2. O
+3. Esc
+4. O
+5. Esc
+6. B
+
+
+Then power-cycle the keyboard using the switch on the back — off, then on.
+
+
+After this, only light 1 will blink. All three channels have been wiped, so every device you used with this keyboard will need pairing again.
+
+
+PAIRING FROM THE TERMINAL (Linux Mint)
+The Mint Bluetooth applet flashes the six-digit passkey as a top-right notification that can vanish before you see it, which leaves the pairing half-finished. Doing it in the terminal avoids that.
+
+
+Open a terminal and run:
+
+
+    bluetoothctl
+    scan on
+
+
+Wait for the MX Keys Mini to appear and note its address. Then:
+
+
+    pair D7:F8:A1:30:5E:86
+
+
+A six-digit passkey will be shown in the terminal. Type that passkey ON THE MX KEYBOARD ITSELF and press Enter, within about 30 seconds.
+
+
+If you get an "AlreadyExists" error, run this first and then pair again:
+
+
+    remove D7:F8:A1:30:5E:86
+
+
+Once paired, make it reconnect automatically:
+
+
+    trust D7:F8:A1:30:5E:86
+    exit
+
+
+KNOWN DEVICE ADDRESSES
+MX Keys Mini keyboard — D7:F8:A1:30:5E:86
+M720 Triathlon mouse — F6:3F:32:77:44:2A
+
+
+RE-PAIRING THE OTHER DEVICES
+Because the reset wipes all three channels, do the other machines too (the ROG Ally X and so on). On each one, delete any stale "MX Keys Mini" entry from its Bluetooth device list first, then pair fresh on its own Easy-Switch channel.
+
+
+NOTE ON THE KEYBOARD ITSELF
+The laptop's own built-in S key is faulty — it sometimes drops or doubles the letter. That's a separate hardware issue, not a Bluetooth one, but worth remembering when a typed password or passkey mysteriously fails.

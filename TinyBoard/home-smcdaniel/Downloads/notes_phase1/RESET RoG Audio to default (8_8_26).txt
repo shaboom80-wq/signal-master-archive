@@ -1,0 +1,195 @@
+﻿RESET RoG Audio to default (8/8/26)
+
+
+To reset Bazzite audio configurations to default on the ROG Ally, run these terminal commands depending on how deep of a reset is needed:
+1. Soft Reset (Restart Audio Services)
+Flushes stuck audio streams and restarts the PipeWire daemon without wiping custom routing.
+ujust restart-pipewire
+
+
+2. Hard Reset (Wipe User Audio State & Cache)
+Clears all saved user-level audio configs, device overrides, and WirePlumber node states, forcing PipeWire to rebuild default device routing from scratch.
+rm -rf ~/.config/pipewire ~/.local/state/wireplumber
+systemctl --user restart --now wireplumber pipewire pipewire-pulse
+
+
+3. Firmware / Hardware Driver Re-apply
+If the ROG Ally onboard speakers are completely undetected after a kernel or BIOS update:
+ujust --choose
+
+
+(Select the option to re-apply/update speaker firmware or audio quirks if prompted).
+If you want to step through troubleshooting or testing line-by-line under the >< protocol, drop >< in your next reply.
+
+
+
+
+Wpctl setup
+1PipeWire 'pipewire-0' [1.4.10, smcdaniel@bazzite, cookie:3171095318]
+└─ Clients:
+       32. uresourced                          [1.4.10, smcdaniel@bazzite, pid:8819]
+       33. WirePlumber                         [1.4.10, smcdaniel@bazzite, pid:2070]
+       41. WirePlumber [export]                [1.4.10, smcdaniel@bazzite, pid:2070]
+       87. pipewire                            [1.4.10, smcdaniel@bazzite, pid:2230]
+       88. libcanberra                         [1.4.10, smcdaniel@bazzite, pid:9011]
+       89. plasma-keyboard                     [1.4.10, smcdaniel@bazzite, pid:8900]
+       92. plasma-keyboard                     [1.4.10, smcdaniel@bazzite, pid:8900]
+       94.                                     [1.4.10, smcdaniel@bazzite, pid:9011]
+       95. plasmashell                         [1.4.10, smcdaniel@bazzite, pid:9059]
+       96. libcanberra                         [1.4.10, smcdaniel@bazzite, pid:9059]
+       97. kwin_wayland                        [1.4.10, smcdaniel@bazzite, pid:8829]
+      100.                                     [1.4.10, smcdaniel@bazzite, pid:9059]
+      105. xdg-desktop-portal                  [1.4.10, smcdaniel@bazzite, pid:8844]
+      110. wpctl                               [1.4.10, smcdaniel@bazzite, pid:14796]
+
+
+Audio
+├─ Devices:
+│      42. Radeon High Definition Audio Controller [alsa]
+│      43. Ryzen HD Audio Controller           [alsa]
+│   
+├─ Sinks:
+│  *   50. Radeon High Definition Audio Controller Pro [vol: 0.95]
+│      51. Radeon High Definition Audio Controller Pro 7 [vol: 0.58]
+│   
+├─ Sources:
+│  *   52. Ryzen HD Audio Controller Analog Stereo [vol: 0.90 MUTED]
+│   
+├─ Filters:
+│   
+└─ Streams:
+       90. plasma-keyboard                                              
+           113. output_FL       > HDMI 0:playback_AUX0 [init]
+           125. output_FR       > HDMI 0:playback_AUX1 [init]
+
+
+Video
+├─ Devices:
+│   
+├─ Sinks:
+│   
+├─ Sources:
+│   
+├─ Filters:
+│   
+└─ Streams:
+
+
+Settings
+└─ Default Configured Devices:
+        0. Audio/Sink    alsa_output.pci-0000_64_00.1.pro-output-3
+        1. Audio/Source  alsa_input.pci-0000_64_00.6.analog-stereo
+
+
+2
+
+
+Updated wpcctl status
+cdaniel@bazzite:/var/home/smcdaniel$ wpctl status
+PipeWire 'pipewire-0' [1.4.10, smcdaniel@bazzite, cookie:3015029480]
+└─ Clients:
+       32. xdg-desktop-portal                  [1.4.10, smcdaniel@bazzite, pid:8844]
+       33. WirePlumber                         [1.4.10, smcdaniel@bazzite, pid:17076]
+       34. plasmashell                         [1.4.10, smcdaniel@bazzite, pid:9059]
+       35. pipewire                            [1.4.10, smcdaniel@bazzite, pid:17077]
+       36. libcanberra                         [1.4.10, smcdaniel@bazzite, pid:9059]
+       37. libcanberra                         [1.4.10, smcdaniel@bazzite, pid:9011]
+       38.                                     [1.4.10, smcdaniel@bazzite, pid:9011]
+       39.                                     [1.4.10, smcdaniel@bazzite, pid:9059]
+       52. WirePlumber [export]                [1.4.10, smcdaniel@bazzite, pid:17076]
+       69. kwin_wayland                        [1.4.10, smcdaniel@bazzite, pid:8829]
+       75. wpctl                               [1.4.10, smcdaniel@bazzite, pid:23844]
+
+
+Audio
+├─ Devices:
+│      53. Radeon High Definition Audio Controller [alsa]
+│      54. Ryzen HD Audio Controller           [alsa]
+│   
+├─ Sinks:
+│      40. Ryzen HD Audio Controller Analog Stereo [vol: 0.40]
+│  *   61. Radeon High Definition Audio Controller Digital Stereo (HDMI) [vol: 0.40]
+│   
+├─ Sources:
+│  *   51. Ryzen HD Audio Controller Analog Stereo [vol: 1.00]
+│   
+├─ Filters:
+│   
+└─ Streams:
+
+
+Video
+├─ Devices:
+│   
+├─ Sinks:
+│   
+├─ Sources:
+│   
+├─ Filters:
+│   
+└─ Streams:
+       70. kwin_wayland                                                 
+            71. output_1        > plasmashell:input_1  [init]
+       72. plasmashell                                                  
+            73. input_1         < kwin_wayland:output_1        [init]
+
+
+Settings
+└─ Default Configured Devices:
+smcdaniel@bazzite:/var/home/smcdaniel$
+
+
+Status updated
+mcdaniel@bazzite:/var/home/smcdaniel$ wpctl status
+PipeWire 'pipewire-0' [1.4.10, smcdaniel@bazzite, cookie:3015029480]
+└─ Clients:
+       32. xdg-desktop-portal                  [1.4.10, smcdaniel@bazzite, pid:8844]
+       33. WirePlumber                         [1.4.10, smcdaniel@bazzite, pid:17076]
+       34. plasmashell                         [1.4.10, smcdaniel@bazzite, pid:9059]
+       35. pipewire                            [1.4.10, smcdaniel@bazzite, pid:17077]
+       36. libcanberra                         [1.4.10, smcdaniel@bazzite, pid:9059]
+       37. libcanberra                         [1.4.10, smcdaniel@bazzite, pid:9011]
+       38.                                     [1.4.10, smcdaniel@bazzite, pid:9011]
+       39.                                     [1.4.10, smcdaniel@bazzite, pid:9059]
+       52. WirePlumber [export]                [1.4.10, smcdaniel@bazzite, pid:17076]
+       69. kwin_wayland                        [1.4.10, smcdaniel@bazzite, pid:8829]
+       75. wpctl                               [1.4.10, smcdaniel@bazzite, pid:24105]
+
+
+Audio
+├─ Devices:
+│      53. Radeon High Definition Audio Controller [alsa]
+│      54. Ryzen HD Audio Controller           [alsa]
+│   
+├─ Sinks:
+│  *   40. Ryzen HD Audio Controller Analog Stereo [vol: 0.40]
+│      61. Radeon High Definition Audio Controller Digital Stereo (HDMI) [vol: 0.40]
+│   
+├─ Sources:
+│  *   51. Ryzen HD Audio Controller Analog Stereo [vol: 1.00]
+│   
+├─ Filters:
+│   
+└─ Streams:
+
+
+Video
+├─ Devices:
+│   
+├─ Sinks:
+│   
+├─ Sources:
+│   
+├─ Filters:
+│   
+└─ Streams:
+       70. kwin_wayland                                                 
+            71. output_1        > plasmashell:input_1  [init]
+       72. plasmashell                                                  
+            73. input_1         < kwin_wayland:output_1        [init]
+
+
+Settings
+└─ Default Configured Devices:
+        0. Audio/Sink    alsa_output.pci-0000_64_00.6.analog-stereo
+smcdaniel@bazzite:/var/home/smcdaniel$

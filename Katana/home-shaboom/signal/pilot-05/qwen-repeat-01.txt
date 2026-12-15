@@ -1,0 +1,17 @@
+Original title: Tinyboard deep spec sheet
+
+**Central Subject:**
+The central subject of the document is the technical specifications and capabilities of the Tinyboard, a handheld gaming PC/compact AI server.
+
+**Summary:**
+The Tinyboard is a compact device powered by an AMD Ryzen Z1 Extreme APU with RDNA 3 graphics, featuring 24 GB of LPDDR5X memory running at 7500 MT/s. It runs on the Bazzite immutable Linux OS with an ostree-image-signed deployment model, supports both native Vulkan and ROCm drivers, and is designed to handle local inference of AI models like qwen2.5-coder:14b and gemma3:12b. It communicates with a remote API client via local mDNS and direct Wi-Fi routing.
+
+**Supporting Evidence:**
+1. The device uses an AMD Ryzen Z1 Extreme APU with RDNA 3 graphics, providing a powerful combination for both gaming and AI workloads.
+2. It has 24 GB of LPDDR5X memory at 7500 MT/s, offering substantial memory bandwidth and capacity.
+3. The operating system is based on Bazzite, an immutable Linux OS, which ensures stability and security with its ostree-image-signed deployment model.
+
+**Uncertainty/Omissions/Limitations:**
+1. The document does not provide specific power consumption figures, which is crucial for understanding the device's battery life.
+2. The reliability of the remote API communication, especially under high load or in different network conditions, is not detailed.
+3. The document does not mention any potential overheating or cooling solutions, which could be important for maintaining performance in a compact form factor.

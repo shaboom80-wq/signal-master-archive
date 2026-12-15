@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "text_extensions": [".txt", ".md", ".markdown", ".json", ".jsonl", ".csv", ".tsv", ".log", ".py", ".sh", ".bash", ".yaml", ".yml", ".toml", ".ini", ".cfg", ".html", ".css", ".js", ".xml", ".rst"],
+  "categories": {
+    "Linux": ["\\blinux\\b|\\bbazzite\\b|\\bubuntu\\b|\\bfedora\\b", "\\bflatpak\\b|\\brpm-ostree\\b|\\bapt-get\\b", "\\bsystemctl\\b|\\bkscreen-doctor\\b|\\bdual.boot\\b"],
+    "Hardware": ["\\bkeyboard\\b|\\bmotherboard\\b|\\bperipheral\\b", "\\bbluetooth\\b|\\beasy-switch\\b|\\blogi(?:tech)?\\b", "\\bapu\\b|\\blpddr\\w*\\b|\\bryzen\\b|\\bhardware architecture\\b"],
+    "AI": ["\\bllm\\b|\\bollama\\b|\\blanguage models?\\b", "\\binference\\b|\\bembeddings?\\b|\\bpretrained\\b", "\\bcontext isolation\\b|\\bmodel assertions\\b|\\bsummariz(?:e|ation|ing)\\b"],
+    "Audio": ["\\baudio\\b|\\brecording\\b", "\\breaper\\b|\\bpipewire\\b|\\bjack\\b", "\\blatency\\b|\\bguitar\\b|\\birig\\b"],
+    "Commands & Prompts": ["\\b(?:system|user|developer) prompt\\b|\\bprompt template\\b", "^\\s*(?:TASK|RULES|SOURCE DOCUMENT):", "^#!.*(?:bash|/sh)\\b|^\\s*(?:sudo|git|python3?|bash|printf|nano)\\s"],
+    "OTHER": [],
+    "NEEDS_REVIEW": []
+  }
+}

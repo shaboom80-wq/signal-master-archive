@@ -1,0 +1,18 @@
+### Original Title
+THE SIGNAL | CONTEXT ISOLATION & EVIDENCE INTEGRITY
+
+### Central Subject
+The document explores the architecture and design principles for isolating context and ensuring evidence integrity in The Signal, focusing on how to protect precise technical reasoning while respecting hardware limitations.
+
+### Summary
+The document proposes an architecture for context isolation and evidence integrity in The Signal to prevent unsupported, irrelevant, or conflicting information from affecting technical reasoning. It outlines three information modes (SEALED, GROUNDED, EXPLORATORY) and emphasizes the importance of explicit source tracking and independent validation. The document also discusses trust boundaries, evidence contracts, and invariants to test the system's correctness.
+
+### Supporting Evidence
+1. **Information Modes**: The document proposes three information modes (SEALED, GROUNDED, EXPLORATORY) to control the types of information that can be accessed during tasks.
+2. **Evidence Gate**: It introduces the concept of an evidence gate that manages sources, units, and tools, ensuring that only approved inputs and operations are used.
+3. **Candidate Evidence-Manifest Contract**: The document includes an illustrative contract that defines the parameters for a task, such as allowed tools, source policy, and missing data handling.
+
+### Uncertainty, Omissions, or Limitations
+- **Implementation Status**: The document is marked as exploratory and not authoritative. It is a discovery document rather than an approved implementation plan.
+- **Pending Decisions**: Several design decisions and implementation details are still pending, including the inter-model information-sharing protocol, specific security boundaries, and orchestration details.
+- **Limitations on Personality Tuning**: The document does not cover topics such as model personality, sycophancy tuning, censorship philosophy, or weight fine-tuning, which are left for further discussion.

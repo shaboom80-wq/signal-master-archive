@@ -1,0 +1,9 @@
+1. Suggested concise title: "Creating a Bazzite Installation USB for MSI Katana Laptop"
+2. Central subject: The process of creating a Bazzite installation USB drive for an MSI Katana laptop.
+3. Summary: The document describes the step-by-step process of creating a Bazzite installation USB drive for an MSI Katana laptop, including identifying and preparing the target USB drive, partitioning and selecting the appropriate Bazzite ISO image, isolating and verifying the file, and executing the deployment process using the `dd` command.
+4. Supporting evidence:
+   - The target hardware profile is specified as an MSI Katana laptop with specific software configurations.
+   - The USB drive is identified as `/dev/sdc` and unmounted before proceeding.
+   - The Bazzite ISO file is located at `/var/home/smcdaniel/Downloads/bazzite-nvidia-open-stable-live-amd64.iso`.
+   - The deployment command uses `dd` with specific options to write the ISO image directly to the USB drive.
+5. Uncertainty or missing information: The document does not provide information on the outcome of the installation process or any potential errors encountered during the procedure. Additionally, there is no mention of the duration of each phase or the size of the Bazzite ISO file.

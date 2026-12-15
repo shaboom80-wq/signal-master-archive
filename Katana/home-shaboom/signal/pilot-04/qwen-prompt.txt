@@ -1,0 +1,147 @@
+THE SIGNAL | DOCUMENT COMPREHENSION TEST 03
+
+You are analyzing one source document. This is a comprehension benchmark, not an implementation request.
+Original document title: The Signal | Context Isolation & Evidence Integrity — Architecture Draft v0.1
+
+TASK:
+1. Suggest a concise descriptive title based on the content only if the original title is missing. Otherwise preserve the original title exactly.
+2. Identify the central subject in one sentence.
+3. Summarize the document in 2-4 sentences.
+4. Identify up to three specific pieces of supporting evidence.
+5. State meaningful uncertainty, omissions, or limitations.
+
+RULES:
+- Use only the supplied document; do not claim its contents were independently verified.
+- Distinguish proposed mechanisms from accepted decisions and implemented capabilities.
+- Distinguish what the document recommends from what actually happened.
+- Do not invent sources, results, or information.
+- Do not propose software changes or unrelated improvements.
+- Return only the requested analysis, labeling original title, central subject, summary, supporting evidence, and uncertainty.
+
+SOURCE DOCUMENT:
+THE SIGNAL | CONTEXT ISOLATION & EVIDENCE INTEGRITY
+Parallel architecture draft v0.1 • Exploratory, not authoritative • October 26, 2026
+Companion discussion: The Signal | Architecture, Core Values & Specialist Models — Complete Discussion
+https://docs.google.com/document/d/1NACSygqb2_3CvG8E88jNjsk6xKcsPZ8Ok83Fw8MIiYI/edit
+Purpose
+Explore how The Signal could protect precise technical reasoning against unsupported, irrelevant, untraceable or conflicting information while respecting Tiny Board's hardware limits. This is a discovery document, not an approved implementation plan. Its purpose is to make the idea understandable and testable without designing the entire future system prematurely.
+Current intentions (grounded in discussion)
+• Prioritize capability per gigabyte; one heavyweight model at a time as an initial operating policy.
+• Keep unrelated history, broad retrieval and speculative material out of tasks requiring exact evidence.
+• Separate approved inputs, model assertions, assumptions and deterministic calculations.
+• Avoid silently accepting one model's unsupported conclusions as another specialist's facts.
+• Keep control of information access, tool execution and model selection in The Signal API.
+• Preserve operator authority. Model independence applies to analysis, not self-appointed objectives.
+• Distinguish technical evidence controls from behavioral or personality fine-tuning, which remains a separate pinned, lower-priority topic.
+Proposed information modes
+SEALED — Only explicitly supplied/approved sources and operations. No automatic chat-history injection, web access or broad memory retrieval. Missing values produce an explicit unresolved result rather than invented precision.
+GROUNDED — Retrieval permitted from an approved, versioned local set of manuals, specifications, notes or indexed documents. Every external claim must identify its source and, ideally, version or section.
+EXPLORATORY — Broader material allowed for investigation and brainstorming; distinctions between established facts, sourced claims, hypotheses and recommendations remain visible.
+IMPORTANT: Sealing a model's input context does not erase its pretrained knowledge or guarantee it will refrain from unsupported assertions. Application-side verification and deliberate source tracking are required.
+Diagram 1 | Candidate precision-task flow
+                    ┌────────────────────────┐
+                    │ Operator: task + inputs│
+                    └────────────┬───────────┘
+                                 ▼
+                    ┌────────────────────────┐
+                    │      SIGNAL API        │
+                    │ Select information mode│
+                    └────────────┬───────────┘
+                                 ▼
+                    ┌────────────────────────┐
+                    │      EVIDENCE GATE     │
+                    │ Sources • units • tools│
+                    └────────────┬───────────┘
+                                 ▼
+                    ┌────────────────────────┐
+                    │ Isolated task context  │
+                    │ 1 specialist as needed │
+                    └────────────┬───────────┘
+                                 ▼
+                    ┌────────────────────────┐
+                    │ Independent validation │
+                    │ deterministic checks   │
+                    └────────────┬───────────┘
+                                 ▼
+                   ┌─────────────┴──────────────┐
+                   ▼                            ▼
+           ┌────────────────┐          ┌────────────────┐
+           │ Verified within│          │ Unresolved:    │
+           │ defined checks │          │ missing proof  │
+           └────────────────┘          └────────────────┘
+Diagram 2 | Possible trust boundaries
+                       ┌─────────────────────────────────┐
+                       │ OPERATOR / USER-GRANTED POLICIES│
+                       └────────────────┬────────────────┘
+                                        ▼
+                       ┌─────────────────────────────────┐
+                       │        THE SIGNAL API          │
+                       │ routing / allowed context/tools│
+                       └───────┬───────────┬─────────────┘
+                               │           │
+                     APPROVED  │           │  DENIED unless permitted
+                               ▼           ▼
+                    ┌────────────────┐   ╳ Web / broad memory /
+                    │ Evidence bundle│     unrelated chat context
+                    │ ids + versions │
+                    └───────┬────────┘
+                            ▼
+                    ┌────────────────┐
+                    │ Task specialist│
+                    │ limited context│
+                    └───────┬────────┘
+                            ▼
+                    ┌────────────────┐
+                    │ Result + claim │
+                    │ evidence status│
+                    └────────────────┘
+This diagram shows logical information boundaries. It does not claim process-level, container-level or network-level security isolation is already implemented.
+Candidate evidence-manifest contract
+{
+  "mode": "sealed",
+  "task": "calculate_spindle_rpm",
+  "inputs": {
+    "diameter_mm": 10,
+    "cutting_speed_m_min": 120
+  },
+  "source_policy": "provided_only",
+  "allow_web": false,
+  "allow_memory": false,
+  "allow_tool_execution": ["rpm_calculator"],
+  "missing_data_policy": "report_missing",
+  "require_verification": true
+}
+Illustrative contract only. The API doesn't yet enforce this schema. A JSON-shaped answer alone is not proof of correctness.
+Mechanical example | Evidence-constrained spindle RPM
+Known supplied data: tool diameter D = 10 mm; approved cutting speed Vc = 120 m/min. Required formula: n = (1000 × Vc)/(π × D). Computed result ≈ 3,820 RPM. This is a calculated spindle-speed target under the given inputs, not authorization to run a machine.
+If Vc is absent, Sealed mode should return “insufficient supplied evidence: cutting speed missing,” rather than inventing a number from remembered general machining advice. Safe real-world use still requires machine, tool, workholding and operational verification.
+Early invariants to test
+INVARIANT A — Sealed tasks never receive unauthorized retrieval output, general memory or unrelated history through the Signal API.
+INVARIANT B — A claim lacking admissible evidence is labeled unsupported or unresolved; it is not silently promoted to an accepted fact.
+INVARIANT C — Deterministic calculations are performed or cross-checked by a non-LLM routine when feasible.
+INVARIANT D — A specialist cannot gain tool permissions simply by asking for them in generated text.
+INVARIANT E — Execution, file mutation and external communication are separately authorized actions, even when discussion remains broad.
+Unresolved design questions
+• Should specialists exchange intermediate conclusions at all, or only evidence-bearing outputs passed through the Signal API?
+• What constitutes admissible evidence for different task families (user-provided specs, local manuals, verified calculator output)?
+• How should outdated or contradictory documents be handled?
+• How much provenance detail is worth retaining on Tiny Board?
+• Can a task temporarily escalate from Sealed to Grounded, and who authorizes that switch?
+• What does independent verification mean for tasks that cannot be reduced to formulas?
+• When would hard OS/container/network isolation be necessary beyond restricting what the API sends?
+Minimal first experiment
+1. Use a single specialist and a single simple engineering task with known inputs.
+2. Run it through Sealed mode: no retrieved context, no inherited unrelated chat history, only an allowlisted calculator.
+3. Compare: complete inputs, missing critical inputs and deliberately conflicting inputs.
+4. Log which sources and tools were made available, and whether the output passed explicit checks.
+5. Change one variable at a time; do not build cross-model messaging until an observed case justifies it.
+Status and relationship to the main architecture
+ACCEPTED DIRECTION: Protect precise reasoning from unapproved information; make claims and verification traceable; keep consequential tools permissioned.
+PROPOSED MECHANISMS: Sealed / Grounded / Exploratory modes, evidence manifest, evidence gate, task-local context, deterministic verifier.
+NOT DECIDED: Inter-model information-sharing protocol, specific security boundary, permanent policy per specialist, orchestration details or implementation milestone.
+NOT PART OF THIS DOCUMENT: Model personality, sycophancy tuning, censorship philosophy or weight fine-tuning. Those subjects remain in the companion core-values discussion.
+PROMOTION RULE: Only move a proposed mechanism into the Authoritative specification after a design decision and at least one implementation/evaluation result support it.
+
+
+APPLICATION LINKAGE — OCTOBER 26, 2026
+The first realistic proving ground for context isolation is the planned local Google Docs Library Indexer. Summarize one document/chunk at a time using only authorized payloads and source IDs; record missing or truncated input; ensure generated classification and summary remain explicitly unverified until checked. Start with clean prompts, explicit failures and deterministic validations. Do NOT promote the full Sealed / Grounded / Exploratory policy system to an immediate build requirement. Plan: https://docs.google.com/document/d/1ZCyfA5ZPnjdra278vxhKV6skRjvhtkeA11C6yKwKbyY/edit

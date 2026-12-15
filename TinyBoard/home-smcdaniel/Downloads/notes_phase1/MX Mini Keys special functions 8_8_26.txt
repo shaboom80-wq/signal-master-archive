@@ -1,0 +1,52 @@
+﻿Logitech MX Keys Mini: Special Functions & Power User Technical Guide
+Document Date: August 8, 2026 (8/8/26)
+Target Hardware: Logitech MX Keys Mini (Bluetooth Low Energy / Logi Bolt)
+1. Exclusive Hardware Keycodes & Dedicated Fn-Row Features
+Unlike traditional desktop keyboards, the MX Keys Mini integrates specialized OS-level and firmware-level dedicated keys along the primary function row:
+Physical Key
+	Special Function
+	Technical Execution & OS Behavior
+ 
+	F1, F2, F3
+	Easy-Switch Hardware Profiles
+	Stores 3 distinct Bluetooth Low Energy (BLE) or Logi Bolt pairing tables inside onboard EEPROM. Holds pairing keys across reboots.
+	F4, F5
+	Smart Backlight Intensity Control
+	Directly alters PWM (Pulse Width Modulation) duty cycle across 7 brightness stages, overriding ambient light photodiode thresholds.
+	F6
+	System Dictation Key
+	Triggers native OS voice-to-text engines: Windows Speech (Win+H), macOS Dictation, or Android Speech-to-Text.
+	F7
+	Emoji Overlay Picker
+	Sends system-level emoji palette shortcuts: Win + . (Windows), Cmd + Ctrl + Space (macOS), or Android Emoji Panel.
+	F8
+	Screen Snippet / Capture
+	Calls Snipping Tool (Win + Shift + S), macOS Grab (Cmd + Shift + 4), or standard OS screenshot.
+	F9
+	Global Microphone Mute/Unmute
+	Sends a hardware-level or software-mapped HID mic-kill event, toggling system microphone input streams universally.
+	F10, F11, F12
+	Media Transport Controls
+	Play/Pause, Track Skip, and Fast Forward mapped directly to HID Consumer Control pages.
+	Mute, Vol-, Vol+
+	Master Audio Control Row
+	Dedicated volume controls situated right of media keys, avoiding combined fn-layer requirements for basic audio tasks.
+	2. Onboard Firmware Key Combos (Direct MCU Commands)
+These key combinations execute directly on the keyboard's internal Microcontroller Unit (MCU) and work on any host system (Linux, Windows, Android, macOS) without requiring software installed:
+* Master Hardware Factory Reset: Press Esc → O → Esc → O → Esc → B in sequence. Clears all stored BLE bonds, restores factory ambient sensing thresholds, and resets MCU state tables.
+* Force OS Layout Switch to Windows / PC: Press and hold Fn + P for 3 seconds until the target Easy-Switch LED illuminates. Re-maps Alt and Cmd / Win keys to standard PC layout.
+* Force OS Layout Switch to macOS / iOS: Press and hold Fn + O for 3 seconds. Swaps Option and Command positions and changes special character routing.
+* Swap Mac Special Characters: Press and hold Fn + U for 3 seconds (Mac layout only) to swap special character mapping (e.g., #, >).
+* Pause / Break Execution: Press Fn + B. Transmits legacy Pause/Break HID scancodes useful in terminal sessions and debugging environments.
+* Scroll Lock Toggle: Press Fn + S. Sends standard Scroll Lock HID scancodes.
+* SysRq / Print Screen Shortcut: Press Fn + Right Shift or Fn + F8 depending on firmware revision.
+* Fn Lock State Toggle: Press Fn + Esc. Toggles physical F-row behavior between native OS function keys (F1–F12) and secondary media/special shortcuts.
+3. Sensor Logic & Battery Power State Optimization
+The MX Keys Mini features advanced hardware power management loops:
+1. Capacitive Proximity Detection: Copper foil elements beneath the upper casing create an electrostatic field. Hand proximity triggers illumination before key actuation occurs.
+2. Ambient Lux Threshholding: An ambient photodiode suppresses backlighting entirely when room illumination exceeds 200 Lux to extend battery life.
+3. Low-Power Battery Cutoff (10% Threshold): When the internal Li-Po battery reaches 10% capacity, the status LED flashes red and backlighting is permanently disabled. This extends remaining usage time from ~10 hours (with backlighting) to up to 500 hours of unlit typing.
+4. Multi-OS Dual Keycap Printing & Modifier Re-Mapping
+Keycaps feature split labels to serve dual platform architectures seamlessly:
+* Left Modifiers: Top label indicates macOS/iOS function (ctrl, opt, cmd); bottom label indicates Windows/Linux/Android function (Ctrl, Win, Alt).
+* Auto-OS Detection: Upon establishing a Bluetooth connection, the keyboard negotiates host OS signatures during the GATT handshake and automatically adjusts keycode assignments accordingly.

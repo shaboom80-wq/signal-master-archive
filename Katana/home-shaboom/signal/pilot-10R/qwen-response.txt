@@ -1,0 +1,18 @@
+1. **Preserve the original document title exactly:**
+   "Bazzite ROG MOBILE RECORDING STATION mk. Ii (Reaper)"
+
+2. **Identify the document's central subject in one sentence:**
+   The document provides step-by-step instructions for setting up a low-latency audio recording environment using a Bazzite ROG mobile station with Reaper DAW on a Linux system.
+
+3. **Summarize the document in 2-4 sentences:**
+   The document outlines the configuration of a Bazzite ROG mobile recording station for use with Reaper DAW on a Linux system. It includes instructions for setting up audio group permissions, configuring PipeWire for low latency, installing helper tools, creating a launch script for Reaper, connecting hardware, and verifying the setup. The goal is to achieve optimal audio performance with minimal latency.
+
+4. **Identify up to three specific pieces of supporting evidence:**
+   - Adding the user to the audio group and configuring real-time limits.
+   - Creating and applying low-latency settings in PipeWire configuration files.
+   - Creating a launch script to start Reaper with specific environment variables.
+
+5. **State meaningful uncertainty, omissions, or limitations:**
+   - The document assumes the user has a basic understanding of Linux command-line operations.
+   - It does not provide detailed troubleshooting steps for common issues.
+   - The effectiveness of the setup depends on the specific hardware and software versions used.

@@ -1,0 +1,15 @@
+1. **Title:** Tinyboard Deep Spec Sheet (ROG Ally X System Profile)
+
+2. **Central Subject:** The central subject of the document is the hardware specifications, software configuration, and operational targets of the Tinyboard, which is a handheld gaming PC and compact AI server.
+
+3. **Summary:** The document provides detailed specifications of the Tinyboard, including its hardware architecture with an AMD Ryzen Z1 Extreme APU, 24 GB of LPDDR5X memory, and dedicated 8 GB VRAM. It also outlines the operating system configuration, container runtime stack, and AI/LLM operational targets, focusing on local inference server capabilities for dense models.
+
+4. **Supporting Evidence:**
+   - The device uses an AMD Ryzen Z1 Extreme APU with Zen 4 CPU cores and RDNA 3 graphics.
+   - It has 24 GB of LPDDR5X memory running at 7500 MT/s, providing 120 GB/s memory bandwidth.
+   - The primary workload involves local inference server operations for 12B to 14B dense models using the Vulkan and ROCm drivers.
+
+5. **Uncertainty, Omissions, or Limitations:**
+   - The document does not provide detailed performance metrics or benchmarks for the Tinyboard's AI/LLM operations.
+   - There is no information on the cooling system or thermal management of the device, which could be crucial for high-performance tasks.
+   - The document does not specify the power consumption or battery life of the Tinyboard, which are important factors for a handheld device.
