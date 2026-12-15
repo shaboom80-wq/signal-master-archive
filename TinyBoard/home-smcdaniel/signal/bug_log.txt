@@ -1,0 +1,8 @@
+﻿2026-09-26 | nano saved file as "y" | open nano WITH the filename: nano name.py
+
+2026-09-26 | NameError on line 1 | file held text, not code. check with: cat name.py
+
+2026-09-26 | got >>> prompt | python3 alone opens Python. run files with: python3 name.py
+
+2026-09-26 | couldn't find bug_log.txt | files save where you are. check prompt or pwd first
+
