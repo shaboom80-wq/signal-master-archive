@@ -107,7 +107,7 @@ The call in the main block became:
     build_report(results, skipped_notes, report_path)
 Python matches arguments by position, so skipped_notes has to sit in the middle slot in both the definition and the call.
 Result
-The script ran cleanly with 16 valid notes, and tail -n 8 ~/signal/phase1_report.txt showed the new section listing The_Signal_Blueprint.8_9_26, knows no king.m4a, and The_Signal Phase 1 Note-Ingestion Script Blueprint.pdf. Shane's version used underscores for the divider and bullets and the heading SKIPPED_FILES; that is cosmetic only.
+The script ran cleanly with 16 valid notes, and tail -n 8 ~/signal/phase1_report.txt showed the new section listing The_Signal_Blueprint.8_9_26, [REDACTED-AUDIO], and The_Signal Phase 1 Note-Ingestion Script Blueprint.pdf. Shane's version used underscores for the divider and bullets and the heading SKIPPED_FILES; that is cosmetic only.
 Terminal commands learned in this session
 * cd, ls: move between folders and list what is in one
 * printf ... > file: write text into a new file
